@@ -1,0 +1,4323 @@
+[
+  {
+    "id": "chunk_0003_03",
+    "content": "Chính phủ Việt Nam xây dựng cơ chế huy động đa dạng nguồn lực để phát triển logistics xanh, số, hiện đại và thông minh. Các nguồn lực bao gồm hợp tác công tư, vốn nhà nước, tư nhân, đầu tư trong nước và ngoài nước, cũng như vốn đầu tư trực tiếp, gián tiếp và vốn vay.",
+    "summary": "- Mục tiêu: Phát triển logistics xanh, số, hiện đại, thông minh.\n- Phương pháp: Xây dựng cơ chế huy động nguồn lực.\n- Nguồn lực huy động: Hợp tác công tư, vốn nhà nước, vốn tư nhân, vốn trong nước, vốn ngoài nước, đầu tư trực tiếp, đầu tư gián tiếp, vốn vay.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Huy Động Nguồn Lực Phát Triển Logistics Xanh, Số",
+      "section": "Các Giải Pháp Tổng Thể",
+      "subsection": "Thứ tư: Huy Động Nguồn Lực",
+      "country": "Vietnam",
+      "policy_type": "strategy",
+      "transport_type": "none",
+      "impact_type": [
+        "infrastructure",
+        "digital",
+        "environment",
+        "cost"
+      ],
+      "entities": [],
+      "keywords": [
+        "huy động nguồn lực",
+        "hợp tác công tư",
+        "đầu tư",
+        "logistics xanh",
+        "logistics số"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "strategy",
+      "importance_score": 0.8,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "vietnam government",
+        "public-private partnership",
+        "state capital",
+        "private capital",
+        "domestic investment",
+        "foreign investment",
+        "direct investment",
+        "indirect investment",
+        "loan capital",
+        "green logistics",
+        "digital logistics",
+        "smart logistics"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0003_04",
+    "content": "Chính phủ Việt Nam đặt mục tiêu quản trị logistics thông minh thông qua việc kết nối các chủ thể như doanh nghiệp, cơ quan quản lý, hải quan, ngân hàng, bảo hiểm và vận tải. Đồng thời, khuyến khích đổi mới sáng tạo và khởi nghiệp, đặc biệt là các startup công nghệ số trong lĩnh vực nền tảng kết nối vận tải, quản lý kho và thương mại điện tử.",
+    "summary": "- Mục tiêu: Quản trị logistics thông minh.\n- Phương pháp: Kết nối doanh nghiệp, cơ quan quản lý, hải quan, ngân hàng, bảo hiểm, vận tải; Khuyến khích đổi mới sáng tạo, khởi nghiệp (startup công nghệ số, nền tảng kết nối vận tải, quản lý kho, thương mại điện tử).",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Quản Trị Logistics Thông Minh và Khuyến Khích Đổi Mới Sáng Tạo",
+      "section": "Các Giải Pháp Tổng Thể",
+      "subsection": "Thứ năm: Quản Trị Logistics Thông Minh",
+      "country": "Vietnam",
+      "policy_type": "strategy",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "digital",
+        "compliance",
+        "cost"
+      ],
+      "entities": [
+        "hải quan",
+        "ngân hàng",
+        "bảo hiểm"
+      ],
+      "keywords": [
+        "quản trị logistics",
+        "kết nối",
+        "đổi mới sáng tạo",
+        "khởi nghiệp",
+        "công nghệ số",
+        "thương mại điện tử"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "strategy",
+      "importance_score": 0.75,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "vietnam government",
+        "smart logistics management",
+        "businesses",
+        "regulatory agencies",
+        "customs",
+        "banks",
+        "insurance companies",
+        "transportation companies",
+        "innovation",
+        "startups",
+        "digital technology",
+        "transport connection platforms",
+        "warehouse management",
+        "e-commerce"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0003_05",
+    "content": "Chính phủ Việt Nam chủ trương phát triển đồng bộ các dịch vụ liên quan nhằm hỗ trợ ngành logistics. Các dịch vụ này bao gồm ngân hàng, bảo hiểm, trung tâm tài chính, chứng khoán, y tế và giáo dục, hướng tới việc tạo ra một hệ sinh thái logistics toàn diện.",
+    "summary": "- Mục tiêu: Phát triển đồng bộ dịch vụ hỗ trợ ngành logistics.\n- Dịch vụ bao gồm: Ngân hàng, bảo hiểm, trung tâm tài chính, chứng khoán, y tế, giáo dục.\n- Kết quả mong muốn: Tạo hệ sinh thái logistics toàn diện.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Phát Triển Đồng Bộ Dịch Vụ Hỗ Trợ Logistics",
+      "section": "Các Giải Pháp Tổng Thể",
+      "subsection": "Thứ sáu: Dịch Vụ Liên Quan",
+      "country": "Vietnam",
+      "policy_type": "strategy",
+      "transport_type": "none",
+      "impact_type": [
+        "cost",
+        "trade"
+      ],
+      "entities": [
+        "ngân hàng",
+        "bảo hiểm",
+        "trung tâm tài chính",
+        "chứng khoán"
+      ],
+      "keywords": [
+        "dịch vụ logistics",
+        "ngân hàng",
+        "bảo hiểm",
+        "tài chính",
+        "chứng khoán",
+        "y tế",
+        "giáo dục"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "strategy",
+      "importance_score": 0.7,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "vietnam government",
+        "logistics services",
+        "banking",
+        "insurance",
+        "financial centers",
+        "securities",
+        "healthcare",
+        "education"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0003_06",
+    "content": "Việt Nam đặt mục tiêu kết nối hệ thống logistics quốc gia với các hệ thống logistics khu vực và quốc tế. Việc này được thực hiện thông qua liên kết để tạo sức mạnh, hợp tác để tạo lợi ích, và đối thoại để củng cố lòng tin, nhằm thúc đẩy hội nhập logistics toàn cầu.",
+    "summary": "- Mục tiêu: Kết nối logistics Việt Nam với hệ thống logistics khu vực và quốc tế.\n- Phương pháp: Liên kết (tạo sức mạnh), hợp tác (tạo lợi ích), đối thoại (củng cố lòng tin).\n- Kết quả mong muốn: Hội nhập logistics toàn cầu, sức mạnh tổng hợp, lợi ích chung.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Kết Nối Logistics Việt Nam Với Khu Vực và Quốc Tế",
+      "section": "Các Giải Pháp Tổng Thể",
+      "subsection": "Thứ bảy: Kết Nối Quốc Tế",
+      "country": "Vietnam",
+      "policy_type": "strategy",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "trade"
+      ],
+      "entities": [],
+      "keywords": [
+        "kết nối logistics",
+        "logistics khu vực",
+        "logistics quốc tế",
+        "hợp tác",
+        "liên kết"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "global_policy",
+      "importance_score": 0.85,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "vietnam logistics",
+        "regional logistics",
+        "international logistics",
+        "cooperation",
+        "dialogue",
+        "global integration"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0003_07",
+    "content": "Ứng dụng khoa học công nghệ, đổi mới sáng tạo và chuyển đổi số là yêu cầu khách quan, lựa chọn chiến lược và ưu tiên hàng đầu trong ngành logistics của Việt Nam. Thủ tướng Chính phủ nhấn mạnh rằng các yếu tố này sẽ giúp Việt Nam trở thành một quốc gia phát triển với thu nhập cao.",
+    "summary": "- Trọng tâm: Ứng dụng khoa học công nghệ, đổi mới sáng tạo, chuyển đổi số.\n- Lĩnh vực: Ngành logistics Việt Nam.\n- Tầm quan trọng: Yêu cầu khách quan, lựa chọn chiến lược, ưu tiên hàng đầu.\n- Mục tiêu dài hạn: Giúp Việt Nam trở thành nước phát triển, thu nhập cao (theo Thủ tướng).",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Ứng Dụng Khoa Học Công Nghệ và Chuyển Đổi Số trong Logistics",
+      "section": "Các Giải Pháp Tổng Thể",
+      "subsection": "Thứ tám: Khoa Học Công Nghệ và Chuyển Đổi Số",
+      "country": "Vietnam",
+      "policy_type": "strategy",
+      "transport_type": "none",
+      "impact_type": [
+        "digital",
+        "cost"
+      ],
+      "entities": [
+        "Thủ tướng Chính phủ"
+      ],
+      "keywords": [
+        "khoa học công nghệ",
+        "đổi mới sáng tạo",
+        "chuyển đổi số",
+        "ngành logistics",
+        "phát triển"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "strategy",
+      "importance_score": 0.9,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "science and technology",
+        "innovation",
+        "digital transformation",
+        "logistics industry",
+        "vietnam",
+        "prime minister"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0003_08",
+    "content": "Thủ tướng Chính phủ yêu cầu Bộ Công Thương khẩn trương hướng dẫn và phối hợp với các bộ, ngành, địa phương, hiệp hội và doanh nghiệp logistics. Mục tiêu là tổ chức thực hiện đúng lộ trình Chiến lược phát triển dịch vụ logistics Việt Nam giai đoạn 2025-2035, với tầm nhìn đến năm 2050.",
+    "summary": "- Cơ quan chịu trách nhiệm: Bộ Công Thương.\n- Chỉ đạo từ: Thủ tướng Chính phủ.\n- Nhiệm vụ: Hướng dẫn, phối hợp thực hiện Chiến lược phát triển dịch vụ logistics Việt Nam.\n- Đối tượng phối hợp: Các bộ, ngành, địa phương, hiệp hội, doanh nghiệp logistics.\n- Thời gian: 2025-2035, tầm nhìn 2050.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Bộ Công Thương Thực Hiện Chiến Lược Phát Triển Logistics",
+      "section": "Nhiệm Vụ Cụ Thể",
+      "subsection": "Bộ Công Thương",
+      "country": "Vietnam",
+      "policy_type": "strategy",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "compliance",
+        "trade"
+      ],
+      "entities": [
+        "Thủ tướng Chính phủ",
+        "Bộ Công Thương",
+        "Chiến lược phát triển dịch vụ logistics Việt Nam thời kỳ 2025 - 2035, tầm nhìn đến 2050"
+      ],
+      "keywords": [
+        "Bộ Công Thương",
+        "chiến lược logistics",
+        "lộ trình",
+        "phối hợp",
+        "doanh nghiệp logistics"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "strategy",
+      "importance_score": 0.8,
+      "time_range": "2025-2035, 2050",
+      "entities_normalized": [
+        "prime minister",
+        "ministry of industry and trade",
+        "vietnam logistics service development strategy 2025-2035 vision 2050",
+        "government agencies",
+        "local authorities",
+        "logistics associations",
+        "logistics businesses"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0003_09_a",
+    "content": "Bộ Tài chính Việt Nam có nhiệm vụ kiện toàn tổ chức và cơ chế hoạt động của Ủy ban Chỉ đạo quốc gia về Cơ chế một cửa ASEAN, Cơ chế một cửa quốc gia và Tạo thuận lợi thương mại (Ủy ban 1899). Đồng thời, Bộ Tài chính sẽ tăng cường hiệu lực và hiệu quả của cơ chế liên ngành, phối hợp từ cấp Trung ương đến địa phương.",
+    "summary": "- Cơ quan chịu trách nhiệm: Bộ Tài chính.\n- Nhiệm vụ chính: Kiện toàn Ủy ban 1899 (Cơ chế một cửa ASEAN, Cơ chế một cửa quốc gia, Tạo thuận lợi thương mại).\n- Mục tiêu khác: Tăng cường hiệu quả cơ chế liên ngành, phối hợp Trung ương-địa phương.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Bộ Tài Chính Kiện Toàn Ủy Ban 1899 và Tái Cơ Cấu Chuỗi Cung Ứng",
+      "section": "Nhiệm Vụ Cụ Thể",
+      "subsection": "Bộ Tài chính",
+      "country": "Vietnam",
+      "policy_type": "strategy",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "compliance",
+        "trade",
+        "digital",
+        "infrastructure"
+      ],
+      "entities": [
+        "Bộ Tài chính",
+        "Ủy ban Chỉ đạo quốc gia về Cơ chế một cửa ASEAN",
+        "Cơ chế một cửa quốc gia",
+        "Tạo thuận lợi thương mại",
+        "Ủy ban 1899"
+      ],
+      "keywords": [
+        "Bộ Tài chính",
+        "Cơ chế một cửa",
+        "Ủy ban 1899",
+        "chuỗi cung ứng",
+        "logistics thông minh",
+        "logistics xanh",
+        "chuyển đổi số"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "regulation",
+      "importance_score": 0.75,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "ministry of finance",
+        "national steering committee on asean single window",
+        "national single window",
+        "trade facilitation",
+        "committee 1899",
+        "inter-agency mechanism",
+        "central government",
+        "local government"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0003_09_b",
+    "content": "Mục tiêu của việc kiện toàn cơ chế là tái cơ cấu chuỗi cung ứng và dịch vụ logistics cả quốc tế lẫn trong nước, đồng thời chuyển đổi mô hình tăng trưởng theo hướng hiệu quả và nâng cao giá trị gia tăng. Bộ Tài chính xác định rõ ba trọng tâm: phát triển hạ tầng logistics là nền tảng, dịch vụ logistics thông minh là động lực, và phát triển xanh, số, hiện đại là trung tâm.",
+    "summary": "- Mục tiêu: Tái cơ cấu chuỗi cung ứng logistics (quốc tế, trong nước), chuyển đổi mô hình tăng trưởng (hiệu quả, giá trị gia tăng).\n- Trọng tâm phát triển logistics: Hạ tầng (nền tảng), dịch vụ thông minh (động lực), phát triển xanh-số-hiện đại (trung tâm).",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Bộ Tài Chính Kiện Toàn Ủy Ban 1899 và Tái Cơ Cấu Chuỗi Cung Ứng",
+      "section": "Nhiệm Vụ Cụ Thể",
+      "subsection": "Bộ Tài chính",
+      "country": "Vietnam",
+      "policy_type": "strategy",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "compliance",
+        "trade",
+        "digital",
+        "infrastructure"
+      ],
+      "entities": [
+        "Bộ Tài chính",
+        "Ủy ban Chỉ đạo quốc gia về Cơ chế một cửa ASEAN",
+        "Cơ chế một cửa quốc gia",
+        "Tạo thuận lợi thương mại",
+        "Ủy ban 1899"
+      ],
+      "keywords": [
+        "Bộ Tài chính",
+        "Cơ chế một cửa",
+        "Ủy ban 1899",
+        "chuỗi cung ứng",
+        "logistics thông minh",
+        "logistics xanh",
+        "chuyển đổi số"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "strategy",
+      "importance_score": 0.85,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "ministry of finance",
+        "supply chain restructuring",
+        "international logistics",
+        "domestic logistics",
+        "growth model transformation",
+        "value added",
+        "logistics infrastructure",
+        "smart logistics services",
+        "green logistics",
+        "digital logistics",
+        "modern logistics"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0003_10",
+    "content": "Bộ Tài chính và Ngân hàng Nhà nước Việt Nam sẽ phối hợp nghiên cứu và xây dựng các chính sách tài chính, tín dụng, cũng như quỹ phát triển logistics xanh. Mục tiêu là khuyến khích và thúc đẩy các doanh nghiệp logistics thực hiện chuyển đổi số và chuyển đổi xanh một cách mạnh mẽ trong tương lai.",
+    "summary": "- Cơ quan chịu trách nhiệm: Bộ Tài chính, Ngân hàng Nhà nước.\n- Nhiệm vụ: Nghiên cứu, xây dựng chính sách tài chính, tín dụng, quỹ phát triển logistics xanh.\n- Mục tiêu: Khuyến khích, thúc đẩy doanh nghiệp logistics chuyển đổi số, chuyển đổi xanh.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Chính Sách Tài Chính và Quỹ Phát Triển Logistics Xanh",
+      "section": "Nhiệm Vụ Cụ Thể",
+      "subsection": "Bộ Tài chính và Ngân hàng Nhà nước",
+      "country": "Vietnam",
+      "policy_type": "strategy",
+      "transport_type": "none",
+      "impact_type": [
+        "cost",
+        "digital",
+        "environment"
+      ],
+      "entities": [
+        "Bộ Tài chính",
+        "Ngân hàng Nhà nước",
+        "quỹ phát triển logistics xanh"
+      ],
+      "keywords": [
+        "chính sách tài chính",
+        "tín dụng",
+        "logistics xanh",
+        "chuyển đổi số",
+        "doanh nghiệp logistics"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "strategy",
+      "importance_score": 0.8,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "ministry of finance",
+        "state bank of vietnam",
+        "financial policies",
+        "credit policies",
+        "green logistics development fund",
+        "logistics businesses",
+        "digital transformation",
+        "green transformation"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0003_11",
+    "content": "Bộ Xây dựng Việt Nam chủ trì, phối hợp với Bộ Công Thương và các địa phương để triển khai quy hoạch giao thông. Mục tiêu là đảm bảo kết nối hiệu quả giữa các trung tâm logistics trên cả nước với cảng biển, cảng cạn và kho ngoại quan. Đồng thời, Bộ Xây dựng cũng chịu trách nhiệm hoàn thiện cơ sở hạ tầng giao thông đa phương thức, bao gồm đường bộ, đường sắt, đường thủy nội địa, đường biển và đường hàng không.",
+    "summary": "- Cơ quan chịu trách nhiệm: Bộ Xây dựng.\n- Đối tượng phối hợp: Bộ Công Thương, các địa phương.\n- Nhiệm vụ: Triển khai quy hoạch giao thông; Đảm bảo kết nối trung tâm logistics với cảng biển, cảng cạn, kho ngoại quan; Hoàn thiện hạ tầng giao thông đa phương thức (đường bộ, sắt, thủy nội địa, biển, hàng không).",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Bộ Xây Dựng Hoàn Thiện Hạ Tầng Giao Thông và Logistics",
+      "section": "Nhiệm Vụ Cụ Thể",
+      "subsection": "Bộ Xây dựng",
+      "country": "Vietnam",
+      "policy_type": "strategy",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "infrastructure",
+        "trade"
+      ],
+      "entities": [
+        "Bộ Xây dựng",
+        "Bộ Công Thương"
+      ],
+      "keywords": [
+        "quy hoạch giao thông",
+        "trung tâm logistics",
+        "cảng biển",
+        "cảng cạn",
+        "kho ngoại quan",
+        "hạ tầng giao thông",
+        "đường bộ",
+        "đường sắt",
+        "đường thủy nội địa",
+        "đường biển",
+        "đường hàng không"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "infrastructure",
+      "importance_score": 0.9,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "ministry of construction",
+        "ministry of industry and trade",
+        "local authorities",
+        "transportation planning",
+        "logistics centers",
+        "seaports",
+        "dry ports",
+        "bonded warehouses",
+        "transport infrastructure",
+        "road transport",
+        "rail transport",
+        "inland waterway transport",
+        "maritime transport",
+        "air transport"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0003_12",
+    "content": "Các địa phương tại Việt Nam được yêu cầu bám sát quy hoạch và triển khai đầu tư có trọng tâm, trọng điểm, tránh dàn trải. Mục tiêu là xác định rõ ưu tiên đầu tư để triển khai hiệu quả các dự án trọng điểm, đột phá, nhằm tạo ra liên kết vùng, liên kết trong nước và quốc tế.",
+    "summary": "- Cơ quan chịu trách nhiệm: Các địa phương.\n- Nhiệm vụ: Bám sát quy hoạch; Đầu tư có trọng tâm, trọng điểm (tránh dàn trải); Xác định ưu tiên đầu tư; Triển khai dự án trọng điểm, đột phá.\n- Mục tiêu: Tạo liên kết vùng, liên kết trong nước, liên kết quốc tế.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Địa Phương Tập Trung Đầu Tư Dự Án Logistics Trọng Điểm",
+      "section": "Nhiệm Vụ Cụ Thể",
+      "subsection": "Các Địa Phương",
+      "country": "Vietnam",
+      "policy_type": "strategy",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "infrastructure",
+        "trade"
+      ],
+      "entities": [],
+      "keywords": [
+        "địa phương",
+        "quy hoạch",
+        "đầu tư trọng điểm",
+        "dự án đột phá",
+        "liên kết vùng",
+        "liên kết quốc tế"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "infrastructure",
+      "importance_score": 0.8,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "local authorities",
+        "planning",
+        "focused investment",
+        "key projects",
+        "breakthrough projects",
+        "regional connectivity",
+        "domestic connectivity",
+        "international connectivity"
+      ]
+    }
+  },
+  {
+    "id": "rag_0001",
+    "content": "Chính phủ Việt Nam đã bổ sung 41 cửa khẩu quốc tế vào danh sách cho phép người nước ngoài nhập cảnh và xuất cảnh bằng thị thực điện tử. Quyết định này được thực hiện theo Điều 2 Nghị quyết số 127/NQ-CP ngày 14/8/2023 về việc áp dụng cấp thị thực điện tử cho công dân các nước và vùng lãnh thổ.",
+    "summary": "Việt Nam bổ sung 41 cửa khẩu quốc tế cho phép nhập/xuất cảnh bằng thị thực điện tử, theo Nghị quyết 127/NQ-CP ngày 14/8/2023.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Mở rộng Thị thực Điện tử tại Việt Nam",
+      "section": "Chính sách Xuất Nhập Cảnh",
+      "subsection": "Thị thực Điện tử",
+      "country": "Vietnam",
+      "policy_type": "regulation",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "compliance",
+        "digital",
+        "trade",
+        "tourism"
+      ],
+      "entities": [
+        "Chính phủ",
+        "Nghị quyết số 127/NQ-CP ngày 14/8/2023"
+      ],
+      "keywords": [
+        "thị thực điện tử",
+        "cửa khẩu quốc tế",
+        "xuất nhập cảnh",
+        "Nghị quyết 127/NQ-CP"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "regulation",
+      "importance_score": 0.7,
+      "time_range": "2023-08-14",
+      "entities_normalized": [
+        "chinh phu",
+        "nghi quyet 127/nq-cp"
+      ]
+    }
+  },
+  {
+    "id": "rag_0002",
+    "content": "Bộ Xây dựng Việt Nam đã ban hành Thông tư số 37/2025/TT-BXD vào ngày 21/11/2025, có hiệu lực từ ngày 08/01/2026. Thông tư này quy định cơ chế và chính sách quản lý giá dịch vụ kiểm định, kiểm tra sản phẩm công nghiệp sử dụng trên tàu biển và phương tiện thủy nội địa. Phạm vi áp dụng không bao gồm tàu biển và phương tiện thủy nội địa phục vụ mục đích quốc phòng, an ninh và tàu cá.",
+    "summary": "Bộ Xây dựng ban hành Thông tư 37/2025/TT-BXD (21/11/2025, hiệu lực 08/01/2026) quy định quản lý giá dịch vụ kiểm định sản phẩm công nghiệp trên tàu biển, phương tiện thủy nội địa (trừ quốc phòng, an ninh, tàu cá).",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Quy định Giá Dịch vụ Kiểm định Tàu Biển và Phương tiện Thủy nội địa",
+      "section": "Chính sách Quản lý Vận tải",
+      "subsection": "Vận tải Đường thủy",
+      "country": "Vietnam",
+      "policy_type": "circular",
+      "transport_type": "water",
+      "impact_type": [
+        "cost",
+        "compliance",
+        "industry"
+      ],
+      "entities": [
+        "Bộ Xây dựng",
+        "Thông tư số 37/2025/TT-BXD"
+      ],
+      "keywords": [
+        "kiểm định",
+        "giá dịch vụ",
+        "tàu biển",
+        "phương tiện thủy nội địa",
+        "sản phẩm công nghiệp"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "regulation",
+      "importance_score": 0.6,
+      "time_range": "2026-01-08",
+      "entities_normalized": [
+        "bo xay dung",
+        "thong tu 37/2025/tt-bxd"
+      ]
+    }
+  },
+  {
+    "id": "rag_0003",
+    "content": "Bộ Xây dựng Việt Nam cũng đã ban hành Thông tư số 33/2025/TT-BXD vào ngày 14/11/2025, quy định về quản lý và khai thác vận tải đường sắt. Thông tư này sẽ có hiệu lực thi hành kể từ ngày 01/01/2026.",
+    "summary": "Bộ Xây dựng ban hành Thông tư 33/2025/TT-BXD (14/11/2025, hiệu lực 01/01/2026) quy định quản lý, khai thác vận tải đường sắt.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Quy định Quản lý Vận tải Đường sắt",
+      "section": "Chính sách Quản lý Vận tải",
+      "subsection": "Vận tải Đường sắt",
+      "country": "Vietnam",
+      "policy_type": "circular",
+      "transport_type": "rail",
+      "impact_type": [
+        "compliance",
+        "infrastructure"
+      ],
+      "entities": [
+        "Bộ Xây dựng",
+        "Thông tư số 33/2025/TT-BXD"
+      ],
+      "keywords": [
+        "quản lý vận tải",
+        "vận tải đường sắt",
+        "khai thác đường sắt"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "regulation",
+      "importance_score": 0.6,
+      "time_range": "2026-01-01",
+      "entities_normalized": [
+        "bo xay dung",
+        "thong tu 33/2025/tt-bxd"
+      ]
+    }
+  },
+  {
+    "id": "rag_0004",
+    "content": "Chính phủ Việt Nam đã ban hành Nghị quyết số 86/NQ-CP ngày 4/11/2025, tập trung vào triển khai các nhiệm vụ trọng tâm cho những tháng cuối năm 2025 nhằm thúc đẩy phát triển kinh tế. Thủ tướng Chính phủ Phạm Minh Chính cũng đã ký Công điện số 220/CĐ-TTg ngày 18/11/2025, yêu cầu các bộ ngành và địa phương hoàn thành việc cắt giảm, đơn giản hóa thủ tục hành chính và điều kiện kinh doanh trong năm 2025. Các chính sách này có tác động trực tiếp và gián tiếp đến hoạt động logistics.",
+    "summary": "Chính phủ Việt Nam ban hành Nghị quyết 86/NQ-CP (04/11/2025) về nhiệm vụ kinh tế cuối năm và Công điện 220/CĐ-TTg (18/11/2025) của Thủ tướng về cắt giảm, đơn giản hóa thủ tục hành chính, ảnh hưởng đến logistics.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Chính sách Thúc đẩy Kinh tế và Cải cách Hành chính Việt Nam Quý 4/2025",
+      "section": "Tổng quan",
+      "subsection": "Chính sách Kinh tế và Hành chính",
+      "country": "Vietnam",
+      "policy_type": "decree",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "trade",
+        "compliance",
+        "cost",
+        "economic"
+      ],
+      "entities": [
+        "Chính phủ",
+        "Nghị quyết số 86/NQ-CP",
+        "Thủ tướng Chính phủ Phạm Minh Chính",
+        "Công điện số 220/CĐ-TTg"
+      ],
+      "keywords": [
+        "phát triển kinh tế",
+        "thủ tục hành chính",
+        "cắt giảm",
+        "đơn giản hóa",
+        "logistics",
+        "Việt Nam"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "regulation",
+      "importance_score": 0.8,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "chinh phu",
+        "nghi quyet 86/nq-cp",
+        "pham minh chinh",
+        "cong dien 220/cd-ttg"
+      ]
+    }
+  },
+  {
+    "id": "rag_0005",
+    "content": "Trong quý 4/2025, lĩnh vực logistics toàn cầu tiếp tục được định hình bởi các thay đổi chính sách quốc tế, bao gồm các quy định mới về thương mại, công nghệ, tài nguyên và nguồn nhân lực. Những thay đổi này tác động mạnh mẽ đến hoạt động logistics trên toàn cầu và tại Việt Nam, đặc biệt tập trung vào tính bền vững, số hóa và các yêu cầu tuân thủ mới liên quan đến thương mại, thông quan hàng hóa và quản lý cảng biển.",
+    "summary": "Q4/2025, logistics toàn cầu chịu ảnh hưởng bởi chính sách quốc tế mới về thương mại, công nghệ, tài nguyên, nhân lực. Xu hướng chính: bền vững, số hóa, tuân thủ quy định thương mại, thông quan, cảng biển, tác động đến Việt Nam.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Xu hướng và Tác động Chính sách Logistics Toàn cầu Quý 4/2025",
+      "section": "Tổng quan",
+      "subsection": "Chính sách logistics quý 4/2025",
+      "country": "Global",
+      "policy_type": "report",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "compliance",
+        "trade",
+        "digital",
+        "environment",
+        "technology"
+      ],
+      "entities": [],
+      "keywords": [
+        "logistics toàn cầu",
+        "chính sách quốc tế",
+        "thương mại",
+        "công nghệ",
+        "bền vững",
+        "số hóa",
+        "tuân thủ",
+        "thông quan",
+        "cảng biển"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "global_policy",
+      "importance_score": 0.7,
+      "time_range": "2025-Q4",
+      "entities_normalized": []
+    }
+  },
+  {
+    "id": "rag_0006",
+    "content": "Hiệp hội Vận tải Hàng không Quốc tế (IATA) đã kêu gọi Liên minh Viễn thông Quốc tế (ITU) và các cơ quan quản lý viễn thông quốc gia ban hành các chính sách cần thiết. Mục tiêu là đảm bảo rằng các mạng 5G và 6G trong tương lai hoạt động gần tần số hàng không không gây ảnh hưởng đến các thiết bị đo độ cao vô tuyến và các hệ thống điện tử hàng không khác, nhằm duy trì an toàn bay.",
+    "summary": "IATA kêu gọi ITU và các quốc gia ban hành chính sách bảo vệ tần số hàng không khỏi nhiễu sóng 5G/6G, nhằm đảm bảo an toàn cho thiết bị đo độ cao vô tuyến và hệ thống điện tử hàng không.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Kêu gọi Chính sách Bảo vệ Tần số Hàng không khỏi 5G/6G",
+      "section": "Thế giới",
+      "subsection": "Thay đổi quy định hàng không",
+      "country": "Global",
+      "policy_type": "advocacy",
+      "transport_type": "air",
+      "impact_type": [
+        "safety",
+        "technology",
+        "compliance"
+      ],
+      "entities": [
+        "Hiệp hội Vận tải Hàng không Quốc tế (IATA)",
+        "Liên minh Viễn thông Quốc tế (ITU)"
+      ],
+      "keywords": [
+        "hàng không",
+        "5G",
+        "6G",
+        "tần số hàng không",
+        "thiết bị đo độ cao vô tuyến",
+        "an toàn bay"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "global_policy",
+      "importance_score": 0.75,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "iata",
+        "itu"
+      ]
+    }
+  },
+  {
+    "id": "rag_0007",
+    "content": "Hoa Kỳ đã chính thức bãi bỏ miễn trừ thuế quan đối với các lô hàng giá trị thấp (quy định 'de minimis' cho hàng nhập khẩu giá trị thấp) vài tháng trước. Liên minh Châu Âu (EU) và Vương quốc Anh cũng đã áp dụng các biện pháp tương tự. Những chính sách này báo hiệu một giai đoạn quản lý chặt chẽ hơn đối với hoạt động thương mại điện tử toàn cầu, tác động trực tiếp đến ngành logistics.",
+    "summary": "Hoa Kỳ, EU, Vương quốc Anh bãi bỏ miễn trừ thuế quan 'de minimis' cho hàng giá trị thấp, báo hiệu siết chặt quản lý thương mại điện tử toàn cầu, ảnh hưởng trực tiếp đến logistics.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Bãi bỏ Miễn trừ Thuế quan 'De Minimis' và Tác động đến Thương mại Điện tử",
+      "section": "Thế giới",
+      "subsection": "Thay đổi quy định thương mại điện tử",
+      "country": "Global",
+      "policy_type": "regulation",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "compliance",
+        "trade",
+        "digital",
+        "cost"
+      ],
+      "entities": [
+        "Hoa Kỳ",
+        "EU",
+        "Vương quốc Anh",
+        "quy định 'de minimis'"
+      ],
+      "keywords": [
+        "miễn trừ thuế quan",
+        "de minimis",
+        "thương mại điện tử",
+        "logistics",
+        "quy định thương mại",
+        "thuế quan"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "global_policy",
+      "importance_score": 0.8,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "united states",
+        "eu",
+        "united kingdom",
+        "de minimis rule"
+      ]
+    }
+  },
+  {
+    "id": "rag_0008",
+    "content": "Vào tháng 11/2025, chính sách của Kênh đào Suez (Ai Cập) tập trung vào việc khôi phục lưu thông sau khi các lo ngại an ninh khu vực lắng dịu. Điều này được thể hiện qua quan hệ đối tác chiến lược với các hãng tàu như Maersk và việc CMA CGM xác nhận hoạt động trở lại. Các chính sách khác bao gồm thúc đẩy 'xanh hóa', cập nhật tọa độ hàng hải và tiếp tục cung cấp ưu đãi giảm giá cho tàu container lớn, đồng thời cân nhắc mở rộng ưu đãi sang các loại tàu khác.",
+    "summary": "Tháng 11/2025, Kênh đào Suez (Ai Cập) tập trung khôi phục lưu thông sau ổn định an ninh, hợp tác với Maersk, CMA CGM. Chính sách bao gồm 'xanh hóa', cập nhật hàng hải, ưu đãi giảm giá cho tàu container lớn (cân nhắc mở rộng).",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Chính sách Khôi phục và Phát triển Kênh đào Suez",
+      "section": "Thế giới",
+      "subsection": "Chính sách Kênh đào Suez",
+      "country": "Egypt",
+      "policy_type": "strategy",
+      "transport_type": "water",
+      "impact_type": [
+        "trade",
+        "infrastructure",
+        "environment",
+        "cost",
+        "security"
+      ],
+      "entities": [
+        "Kênh đào Suez",
+        "Maersk",
+        "CMA CGM"
+      ],
+      "keywords": [
+        "Kênh đào Suez",
+        "Ai Cập",
+        "an ninh khu vực",
+        "hàng hải",
+        "xanh hóa",
+        "ưu đãi",
+        "tàu container"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "global_policy",
+      "importance_score": 0.8,
+      "time_range": "2025-11",
+      "entities_normalized": [
+        "suez canal",
+        "maersk",
+        "cma cgm"
+      ]
+    }
+  },
+  {
+    "id": "rag_0009",
+    "content": "Ấn Độ liên tục thúc đẩy hợp tác quốc tế và mở rộng các tuyến hàng không để tăng hiệu quả khai thác thị trường thương mại và du lịch quốc tế. Ngành hàng không Ấn Độ được dự đoán sẽ đứng thứ ba thế giới vào năm 2030, với nhu cầu hành khách tăng cao. Điều này thúc đẩy Chính phủ Ấn Độ đầu tư nâng cấp cơ sở hạ tầng hàng không, tạo ra cơ hội mới cho các quan hệ đối tác quốc tế.",
+    "summary": "Ấn Độ đẩy mạnh hợp tác quốc tế, mở rộng tuyến hàng không thúc đẩy thương mại/du lịch. Ngành hàng không dự kiến top 3 thế giới 2030, Chính phủ đầu tư nâng cấp hạ tầng, tạo cơ hội đối tác quốc tế.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Phát triển Ngành Hàng không Ấn Độ và Hợp tác Quốc tế",
+      "section": "Thế giới",
+      "subsection": "Phát triển hàng không Ấn Độ",
+      "country": "India",
+      "policy_type": "strategy",
+      "transport_type": "air",
+      "impact_type": [
+        "trade",
+        "tourism",
+        "infrastructure",
+        "international_relations"
+      ],
+      "entities": [
+        "Chính phủ Ấn Độ"
+      ],
+      "keywords": [
+        "Ấn Độ",
+        "hợp tác quốc tế",
+        "hàng không",
+        "cơ sở hạ tầng",
+        "thương mại",
+        "du lịch",
+        "dự báo 2030"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "global_policy",
+      "importance_score": 0.7,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "government of india"
+      ]
+    }
+  },
+  {
+    "id": "rag_0010",
+    "content": "Chiến lược phát triển dịch vụ logistics Việt Nam thời kỳ 2025 - 2035, tầm nhìn đến năm 2050 đã được Thủ tướng Chính phủ phê duyệt tại Quyết định số 2229/QĐ-TTg, ban hành ngày 9/10/2025. Chiến lược này định hướng phát triển dịch vụ logistics thành một ngành kinh tế quan trọng, nhằm phát huy tối đa năng lực của các địa phương, thúc đẩy liên kết các vùng kinh tế, khu vực và quốc tế. Logistics được coi là yếu tố động lực và dịch vụ thiết yếu thúc đẩy phát triển kinh tế - xã hội.",
+    "summary": "Chiến lược phát triển logistics Việt Nam 2025-2035, tầm nhìn 2050, được Thủ tướng phê duyệt (Quyết định 2229/QĐ-TTg, 09/10/2025). Mục tiêu: logistics thành ngành kinh tế quan trọng, phát huy năng lực địa phương, thúc đẩy liên kết vùng/quốc tế, động lực phát triển kinh tế - xã hội.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Phê duyệt và Định hướng Chiến lược Logistics Quốc gia Việt Nam 2025-2050",
+      "section": "1.1",
+      "subsection": "Phê duyệt Chiến lược Logistics Quốc gia",
+      "country": "Vietnam",
+      "policy_type": "strategy",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "trade",
+        "infrastructure",
+        "digital",
+        "economic",
+        "regional_development"
+      ],
+      "entities": [
+        "Chiến lược phát triển dịch vụ logistics Việt Nam thời kỳ 2025 - 2035, tầm nhìn đến năm 2050",
+        "Thủ tướng Chính phủ",
+        "Quyết định số 2229/QĐ-TTg"
+      ],
+      "keywords": [
+        "logistics",
+        "chiến lược",
+        "phát triển kinh tế",
+        "dịch vụ logistics",
+        "liên kết vùng",
+        "quốc tế",
+        "kinh tế - xã hội",
+        "Việt Nam",
+        "Quyết định 2229/QĐ-TTg"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "strategy",
+      "importance_score": 0.9,
+      "time_range": "2025-10-09",
+      "entities_normalized": [
+        "vietnam logistics development strategy 2025-2035, vision to 2050",
+        "prime minister",
+        "decision 2229/qd-ttg"
+      ]
+    }
+  },
+  {
+    "id": "rag_0011",
+    "content": "Chiến lược phát triển dịch vụ logistics Việt Nam 2025-2035, tầm nhìn 2050, đặt mục tiêu phát triển bền vững, hiệu quả, chất lượng cao, tăng giá trị gia tăng và năng lực cạnh tranh. Chiến lược này tận dụng lợi thế của Việt Nam trong chuỗi cung ứng và chuỗi giá trị toàn cầu, dựa trên kết cấu hạ tầng giao thông, thương mại và công nghệ hiện đại. Mục tiêu đến năm 2035 bao gồm: đóng góp 5-7% vào GDP, tốc độ tăng trưởng 12-15%, giảm chi phí logistics xuống 12-15% GDP, xếp hạng LPI trong nhóm 40 nước đứng đầu, hình thành 5 trung tâm logistics tầm cỡ quốc tế và 70% lao động có chuyên môn. Tầm nhìn đến năm 2050 nâng các mục tiêu lên cao hơn, hướng tới 10 trung tâm logistics quốc tế và 90% lao động có chuyên môn.",
+    "summary": "Chiến lược logistics Việt Nam 2025-2035 (tầm nhìn 2050) đặt mục tiêu: bền vững, hiệu quả, cạnh tranh, giá trị gia tăng cao, dựa trên hạ tầng hiện đại. Mục tiêu 2035: 5-7% GDP, tăng trưởng 12-15%, chi phí logistics 12-15% GDP, LPI top 40, 5 trung tâm quốc tế, 70% lao động chuyên môn. Tầm nhìn 2050: 10 trung tâm, 90% lao động chuyên môn.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Mục tiêu và Chỉ số Hiệu suất của Chiến lược Logistics Việt Nam 2025-2050",
+      "section": "1.1",
+      "subsection": "Mục tiêu và Tầm nhìn Chiến lược Logistics",
+      "country": "Vietnam",
+      "policy_type": "strategy",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "cost",
+        "infrastructure",
+        "trade",
+        "digital",
+        "human_resources",
+        "economic"
+      ],
+      "entities": [
+        "Chiến lược phát triển dịch vụ logistics Việt Nam thời kỳ 2025 - 2035, tầm nhìn đến năm 2050",
+        "GDP",
+        "LPI"
+      ],
+      "keywords": [
+        "logistics",
+        "bền vững",
+        "giá trị gia tăng",
+        "năng lực cạnh tranh",
+        "chuỗi cung ứng",
+        "hạ tầng giao thông",
+        "thương mại",
+        "công nghệ",
+        "GDP",
+        "chi phí logistics",
+        "LPI",
+        "trung tâm logistics",
+        "lao động chuyên môn",
+        "Việt Nam",
+        "mục tiêu 2035",
+        "tầm nhìn 2050"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "strategy",
+      "importance_score": 0.95,
+      "time_range": "2025-2035",
+      "entities_normalized": [
+        "vietnam logistics development strategy 2025-2035, vision to 2050",
+        "gdp",
+        "lpi"
+      ]
+    }
+  },
+  {
+    "id": "rag_0012",
+    "content": "Các địa phương tại Việt Nam đã chủ động xây dựng kế hoạch hành động, điều chỉnh quy hoạch và huy động nguồn lực để triển khai hiệu quả Chiến lược logistics quốc gia 2025 - 2035, tầm nhìn 2050. Mục tiêu chung là nâng cao năng lực cạnh tranh, giảm chi phí logistics và đưa logistics thành ngành kinh tế mũi nhọn. Đối với Hà Nội, lĩnh vực logistics đạt tăng trưởng 13-15% (vượt mục tiêu quốc gia) và tỷ lệ thuê ngoài dịch vụ logistics 55-60% (tiệm cận yêu cầu). Tuy nhiên, chi phí logistics/GDP của Hà Nội vẫn ở mức 16-17%, cao hơn chỉ tiêu quốc gia, và thành phố chưa hình thành trung tâm logistics cấp vùng đúng nghĩa.",
+    "summary": "Địa phương Việt Nam triển khai Chiến lược logistics quốc gia 2025-2050, mục tiêu nâng cạnh tranh, giảm chi phí. Hà Nội tăng trưởng 13-15% (vượt), thuê ngoài 55-60%. Chi phí logistics/GDP 16-17% (cao), thiếu trung tâm logistics cấp vùng.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Triển khai Chiến lược Logistics Quốc gia và Tình hình tại Hà Nội",
+      "section": "1.1",
+      "subsection": "Triển khai Chiến lược Logistics tại địa phương",
+      "country": "Vietnam",
+      "policy_type": "report",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "cost",
+        "infrastructure",
+        "trade",
+        "economic",
+        "regional_development"
+      ],
+      "entities": [
+        "Chiến lược logistics quốc gia 2025 - 2035, tầm nhìn 2050",
+        "Hà Nội",
+        "GDP"
+      ],
+      "keywords": [
+        "địa phương",
+        "kế hoạch hành động",
+        "quy hoạch",
+        "năng lực cạnh tranh",
+        "chi phí logistics",
+        "ngành kinh tế mũi nhọn",
+        "Hà Nội",
+        "tăng trưởng logistics",
+        "thuê ngoài dịch vụ logistics",
+        "trung tâm logistics cấp vùng"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "fact",
+      "importance_score": 0.7,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "national logistics strategy 2025-2035, vision 2050",
+        "hanoi",
+        "gdp"
+      ]
+    }
+  },
+  {
+    "id": "rag_0013",
+    "content": "Để khắc phục những hạn chế, Hà Nội kiến nghị Chính phủ sửa đổi Nghị định 163/2017/NĐ-CP, bổ sung các quy định về logistics đô thị, logistics thương mại điện tử và mô hình trung tâm logistics đa tầng. Thành phố cũng đề xuất các cơ chế đặc thù như giải phóng mặt bằng cho các trung tâm phân phối nội địa (ICD), ưu đãi thuế cho logistics xanh, kho lạnh và vận tải đa phương thức, cùng với hỗ trợ tín dụng cho logistics nông sản.",
+    "summary": "Hà Nội kiến nghị sửa Nghị định 163/2017/NĐ-CP, bổ sung logistics đô thị, e-commerce, trung tâm đa tầng. Đề xuất cơ chế đặc thù: giải phóng mặt bằng ICD, ưu đãi thuế (logistics xanh, kho lạnh, vận tải đa phương thức), hỗ trợ tín dụng logistics nông sản.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Đề xuất Chính sách Logistics của Hà Nội",
+      "section": "1.1",
+      "subsection": "Kiến nghị của Hà Nội",
+      "country": "Vietnam",
+      "policy_type": "proposal",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "cost",
+        "infrastructure",
+        "compliance",
+        "trade",
+        "environment",
+        "digital"
+      ],
+      "entities": [
+        "Hà Nội",
+        "Chính phủ",
+        "Nghị định 163/2017/NĐ-CP",
+        "ICD"
+      ],
+      "keywords": [
+        "Hà Nội",
+        "kiến nghị",
+        "Nghị định 163/2017/NĐ-CP",
+        "logistics đô thị",
+        "logistics thương mại điện tử",
+        "trung tâm logistics đa tầng",
+        "giải phóng mặt bằng ICD",
+        "ưu đãi thuế",
+        "logistics xanh",
+        "kho lạnh",
+        "vận tải đa phương thức",
+        "logistics nông sản"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "regulation",
+      "importance_score": 0.75,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "hanoi",
+        "chinh phu",
+        "decree 163/2017/nd-cp",
+        "icd"
+      ]
+    }
+  },
+  {
+    "id": "rag_0014",
+    "content": "Trong năm 2025, Hà Nội sẽ cập nhật quy hoạch logistics của mình để phù hợp với Quy hoạch Thủ đô 2021 - 2030. Thành phố cũng sẽ đẩy nhanh đầu tư vào các trung tâm logistics, triển khai logistics điện tử và hoàn thiện cơ sở dữ liệu doanh nghiệp logistics nhằm nâng cao hiệu quả và năng lực cạnh tranh của ngành.",
+    "summary": "Năm 2025, Hà Nội sẽ cập nhật quy hoạch logistics theo Quy hoạch Thủ đô 2021-2030, đẩy nhanh đầu tư trung tâm logistics, triển khai e-logistics, hoàn thiện CSDL doanh nghiệp logistics.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Kế hoạch Phát triển Logistics của Hà Nội năm 2025",
+      "section": "1.1",
+      "subsection": "Kế hoạch phát triển Logistics của Hà Nội",
+      "country": "Vietnam",
+      "policy_type": "plan",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "infrastructure",
+        "digital",
+        "economic",
+        "compliance"
+      ],
+      "entities": [
+        "Hà Nội",
+        "Quy hoạch Thủ đô 2021 - 2030"
+      ],
+      "keywords": [
+        "Hà Nội",
+        "quy hoạch logistics",
+        "Quy hoạch Thủ đô 2021 - 2030",
+        "trung tâm logistics",
+        "logistics điện tử",
+        "cơ sở dữ liệu doanh nghiệp logistics",
+        "đầu tư"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "infrastructure",
+      "importance_score": 0.65,
+      "time_range": "2025",
+      "entities_normalized": [
+        "hanoi",
+        "hanoi master plan 2021-2030"
+      ]
+    }
+  },
+  {
+    "id": "rag_0001_01",
+    "content": "Sau ngày 1/7/2025, TP.Hồ Chí Minh đã sáp nhập với Bình Dương và Bà Rịa - Vũng Tàu, tạo thành một vùng đô thị - kinh tế - logistics có quy mô lớn. Vùng này có diện tích hơn 6.700 km² và dân số dự kiến đạt 18 - 20 triệu người vào năm 2045.",
+    "summary": "HCMC, Bình Dương, Bà Rịa-Vũng Tàu merged on 2025-07-01, forming a large urban-economic-logistics region. Area: >6,700 km². Projected population: 18-20 million by 2045.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "TP. Hồ Chí Minh: Post-Merger Regional Overview",
+      "section": "Thành phố Hồ Chí Minh",
+      "subsection": "Vị thế và Hạ tầng Logistics hiện tại",
+      "country": "Vietnam",
+      "policy_type": "report",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "infrastructure",
+        "trade",
+        "digital"
+      ],
+      "entities": [
+        "TP.Hồ Chí Minh",
+        "Bình Dương",
+        "Bà Rịa - Vũng Tàu"
+      ],
+      "keywords": [
+        "vùng đô thị - kinh tế - logistics",
+        "sáp nhập",
+        "diện tích",
+        "dân số"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "fact",
+      "importance_score": 0.8,
+      "time_range": "2025-2045",
+      "entities_normalized": [
+        "ho chi minh city",
+        "binh duong",
+        "ba ria - vung tau"
+      ]
+    }
+  },
+  {
+    "id": "rag_0001_02",
+    "content": "Khu vực sáp nhập của TP. Hồ Chí Minh kỳ vọng sẽ trở thành trung tâm logistics, tài chính, công nghệ cao và giao thương quốc tế lớn nhất cả nước. Với hơn 13.300 doanh nghiệp logistics đang hoạt động, chiếm khoảng 60% tổng số doanh nghiệp logistics Việt Nam, TP. Hồ Chí Minh giữ vai trò đầu tàu của cả nước.",
+    "summary": "Merged HCMC region aims to be Vietnam's largest international logistics, finance, high-tech, and trade hub. HCMC hosts >13,300 logistics businesses, accounting for ~60% of Vietnam's total, positioning it as a national leader.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "TP. Hồ Chí Minh: Strategic Economic Role and Logistics Dominance",
+      "section": "Thành phố Hồ Chí Minh",
+      "subsection": "Vị thế và Hạ tầng Logistics hiện tại",
+      "country": "Vietnam",
+      "policy_type": "report",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "infrastructure",
+        "trade",
+        "digital"
+      ],
+      "entities": [
+        "TP.Hồ Chí Minh",
+        "Việt Nam"
+      ],
+      "keywords": [
+        "trung tâm logistics",
+        "tài chính",
+        "công nghệ cao",
+        "giao thương quốc tế",
+        "doanh nghiệp logistics"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "fact",
+      "importance_score": 0.9,
+      "time_range": "ongoing",
+      "entities_normalized": [
+        "ho chi minh city",
+        "vietnam"
+      ]
+    }
+  },
+  {
+    "id": "rag_0001_03",
+    "content": "TP. Hồ Chí Minh hiện quản lý hơn 200 trung tâm logistics và khu thương mại tự do. Các mô hình này bao gồm khu thương mại tự do Cần Giờ (điểm trung chuyển quốc tế) và khu thương mại tự do An Bình, kết nối tuyến đường sắt TP. Hồ Chí Minh – Lộc Ninh – Cái Mép – Thị Vải.",
+    "summary": "HCMC manages >200 logistics centers and free trade zones. Key examples: Cần Giờ Free Trade Zone (international transshipment point), An Bình Free Trade Zone (connected to HCMC – Lộc Ninh – Cái Mép – Thị Vải railway).",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "TP. Hồ Chí Minh: Logistics Centers and Free Trade Zones",
+      "section": "Thành phố Hồ Chí Minh",
+      "subsection": "Vị thế và Hạ tầng Logistics hiện tại",
+      "country": "Vietnam",
+      "policy_type": "report",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "infrastructure",
+        "trade"
+      ],
+      "entities": [
+        "TP.Hồ Chí Minh",
+        "khu thương mại tự do Cần Giờ",
+        "khu thương mại tự do An Bình",
+        "Lộc Ninh",
+        "Cái Mép",
+        "Thị Vải"
+      ],
+      "keywords": [
+        "trung tâm logistics",
+        "khu thương mại tự do",
+        "cảng biển",
+        "đường sắt",
+        "trung chuyển quốc tế"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "infrastructure",
+      "importance_score": 0.7,
+      "time_range": "ongoing",
+      "entities_normalized": [
+        "ho chi minh city",
+        "can gio free trade zone",
+        "an binh free trade zone",
+        "loc ninh",
+        "cai mep",
+        "thi vai"
+      ]
+    }
+  },
+  {
+    "id": "rag_0002_01",
+    "content": "Theo Chiến lược phát triển dịch vụ logistics Việt Nam 2025-2035, tầm nhìn 2050, TP. Hồ Chí Minh đặt mục tiêu trở thành trung tâm logistics châu Á vào năm 2045. Thành phố cũng hướng tới nâng tỷ trọng đóng góp logistics lên 30-40% GDP khu vực và xây dựng 4-6 trung tâm logistics quốc tế đến năm 2050.",
+    "summary": "HCMC aims to be an Asian logistics hub by 2045, per Vietnam's 2025-2035 Logistics Strategy. Goals include: 30-40% regional GDP contribution from logistics, and 4-6 international logistics centers by 2050.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "TP. Hồ Chí Minh: Long-term Logistics Goals",
+      "section": "Thành phố Hồ Chí Minh",
+      "subsection": "Mục tiêu chiến lược và Kế hoạch hành động",
+      "country": "Vietnam",
+      "policy_type": "strategy",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "infrastructure",
+        "trade",
+        "digital",
+        "cost"
+      ],
+      "entities": [
+        "Chiến lược phát triển dịch vụ logistics Việt Nam thời kỳ 2025 - 2035, tầm nhìn đến năm 2050",
+        "TP. Hồ Chí Minh"
+      ],
+      "keywords": [
+        "trung tâm logistics châu Á",
+        "đóng góp GDP",
+        "trung tâm logistics quốc tế"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "strategy",
+      "importance_score": 0.9,
+      "time_range": "2025-2050",
+      "entities_normalized": [
+        "ho chi minh city",
+        "vietnam logistics development strategy 2025-2035",
+        "asia"
+      ]
+    }
+  },
+  {
+    "id": "rag_0002_02",
+    "content": "TP. Hồ Chí Minh đang tích cực xây dựng kế hoạch hành động để triển khai Chiến lược, tập trung vào quy hoạch trung tâm logistics, phát triển logistics thông minh và tự động. Kế hoạch cũng bao gồm mở rộng hạ tầng giao thông kết nối và xây dựng mô hình khu thương mại tự do làm động lực tăng trưởng mới.",
+    "summary": "HCMC's action plan for logistics strategy focuses on: logistics center planning, smart/automated logistics development, expanding transport infrastructure, and establishing free trade zones as new growth drivers.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "TP. Hồ Chí Minh: Logistics Action Plan Components",
+      "section": "Thành phố Hồ Chí Minh",
+      "subsection": "Mục tiêu chiến lược và Kế hoạch hành động",
+      "country": "Vietnam",
+      "policy_type": "strategy",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "infrastructure",
+        "trade",
+        "digital"
+      ],
+      "entities": [
+        "TP. Hồ Chí Minh"
+      ],
+      "keywords": [
+        "kế hoạch hành động",
+        "logistics thông minh",
+        "logistics tự động",
+        "hạ tầng giao thông",
+        "khu thương mại tự do"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "strategy",
+      "importance_score": 0.8,
+      "time_range": "ongoing",
+      "entities_normalized": [
+        "ho chi minh city"
+      ]
+    }
+  },
+  {
+    "id": "rag_0002_03",
+    "content": "TP. Hồ Chí Minh phối hợp với Chính phủ để điều chỉnh, bổ sung cơ chế đặc thù theo Nghị quyết 18 của Quốc hội. Các chính sách này bao gồm quy định cho logistics, hạ tầng thương mại tự do và khu trung chuyển hàng hóa quốc tế.",
+    "summary": "HCMC collaborates with the Government to amend special mechanisms under National Assembly Resolution 18. Policies cover logistics, free trade zone infrastructure, and international cargo transshipment areas.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "TP. Hồ Chí Minh: Policy Proposals under Resolution 18",
+      "section": "Thành phố Hồ Chí Minh",
+      "subsection": "Mục tiêu chiến lược và Kế hoạch hành động",
+      "country": "Vietnam",
+      "policy_type": "regulation",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "infrastructure",
+        "trade",
+        "compliance"
+      ],
+      "entities": [
+        "TP. Hồ Chí Minh",
+        "Chính phủ",
+        "Nghị quyết 18 của Quốc hội"
+      ],
+      "keywords": [
+        "cơ chế đặc thù",
+        "khu thương mại tự do",
+        "khu trung chuyển hàng hóa quốc tế",
+        "Nghị quyết 18"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "regulation",
+      "importance_score": 0.8,
+      "time_range": "ongoing",
+      "entities_normalized": [
+        "ho chi minh city",
+        "government",
+        "national assembly resolution 18"
+      ]
+    }
+  },
+  {
+    "id": "rag_0003_01",
+    "content": "Sau sáp nhập, Đà Nẵng sở hữu hệ thống hạ tầng chiến lược đồng bộ, bao gồm cảng biển, sân bay, đường sắt, đường bộ, khu công nghệ cao, khu công nghiệp và vùng nông nghiệp công nghệ cao. Hệ thống này tạo nền tảng vững chắc cho phát triển kinh tế.",
+    "summary": "Post-merger, Đà Nẵng has integrated strategic infrastructure: seaports, airport, rail, roads, high-tech zones, industrial parks, and high-tech agricultural areas, forming a strong economic development foundation.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Đà Nẵng: Integrated Strategic Infrastructure Post-Merger",
+      "section": "Thành phố Đà Nẵng",
+      "subsection": "Hạ tầng chiến lược và Định hướng phát triển Logistics",
+      "country": "Vietnam",
+      "policy_type": "report",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "infrastructure",
+        "trade"
+      ],
+      "entities": [
+        "Đà Nẵng"
+      ],
+      "keywords": [
+        "hạ tầng chiến lược",
+        "cảng biển",
+        "sân bay",
+        "đường sắt",
+        "đường bộ",
+        "khu công nghệ cao",
+        "khu công nghiệp",
+        "nông nghiệp công nghệ cao"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "infrastructure",
+      "importance_score": 0.7,
+      "time_range": "ongoing",
+      "entities_normalized": [
+        "da nang"
+      ]
+    }
+  },
+  {
+    "id": "rag_0003_02",
+    "content": "Cảng biển Đà Nẵng có công suất tiếp nhận tàu 55.000 tấn. Sân bay quốc tế Đà Nẵng đóng vai trò trung tâm điều phối hàng không của miền Trung. Mạng lưới đường bộ của thành phố dài hơn 13.000 km, bao gồm cao tốc, quốc lộ, đường tỉnh và đường đô thị. Nhiều tuyến đường sắt và đường sắt tốc độ cao đang được nghiên cứu.",
+    "summary": "Đà Nẵng's infrastructure: Seaport capacity for 55,000-ton vessels. Da Nang International Airport is Central Vietnam's air coordination hub. Road network: >13,000 km (expressways, national/provincial/urban roads). High-speed rail routes are under study.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Đà Nẵng: Specific Infrastructure Capacities",
+      "section": "Thành phố Đà Nẵng",
+      "subsection": "Hạ tầng chiến lược và Định hướng phát triển Logistics",
+      "country": "Vietnam",
+      "policy_type": "report",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "infrastructure"
+      ],
+      "entities": [
+        "Đà Nẵng",
+        "sân bay quốc tế Đà Nẵng"
+      ],
+      "keywords": [
+        "cảng biển",
+        "sân bay quốc tế Đà Nẵng",
+        "đường bộ",
+        "đường sắt tốc độ cao"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "infrastructure",
+      "importance_score": 0.7,
+      "time_range": "ongoing",
+      "entities_normalized": [
+        "da nang",
+        "da nang international airport"
+      ]
+    }
+  },
+  {
+    "id": "rag_0003_03",
+    "content": "Đà Nẵng định hướng phát triển logistics bằng cách xây dựng trung tâm logistics hàng không gắn với sân bay quốc tế Đà Nẵng và hình thành khu thương mại tự do Đà Nẵng. Thành phố cũng sẽ phát triển trung tâm phân phối - kho bãi - logistics nông sản ở phía Nam, đầu tư trung tâm logistics đô thị và kêu gọi tập đoàn quốc tế đầu tư hạ tầng logistics tiên tiến.",
+    "summary": "Đà Nẵng's logistics development strategy: establish an air logistics center (linked to Da Nang International Airport), create a Da Nang Free Trade Zone, develop an agricultural logistics distribution center in the South, invest in urban logistics, and attract international investment for advanced logistics infrastructure.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Đà Nẵng: Logistics Development Directions",
+      "section": "Thành phố Đà Nẵng",
+      "subsection": "Hạ tầng chiến lược và Định hướng phát triển Logistics",
+      "country": "Vietnam",
+      "policy_type": "strategy",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "infrastructure",
+        "trade",
+        "digital"
+      ],
+      "entities": [
+        "Đà Nẵng",
+        "sân bay quốc tế Đà Nẵng",
+        "khu thương mại tự do Đà Nẵng"
+      ],
+      "keywords": [
+        "logistics hàng không",
+        "khu thương mại tự do",
+        "logistics nông sản",
+        "logistics đô thị",
+        "đầu tư quốc tế"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "strategy",
+      "importance_score": 0.8,
+      "time_range": "ongoing",
+      "entities_normalized": [
+        "da nang",
+        "da nang international airport",
+        "da nang free trade zone"
+      ]
+    }
+  },
+  {
+    "id": "rag_0004_01",
+    "content": "Đà Nẵng đang trình Quốc hội điều chỉnh Nghị quyết 36, tập trung vào cơ chế thu hút đầu tư hạ tầng logistics và quy định thu hồi đất cho các dự án chiến lược. Thành phố cũng đề xuất chính sách ưu đãi lớn hơn cho logistics xanh và logistics công nghệ cao.",
+    "summary": "Đà Nẵng proposes National Assembly Resolution 36 adjustments to: improve logistics infrastructure investment mechanisms, streamline land recovery for strategic projects, and offer greater incentives for green and high-tech logistics.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Đà Nẵng: Proposed Policy Adjustments to Resolution 36",
+      "section": "Thành phố Đà Nẵng",
+      "subsection": "Kiến nghị chính sách, Mục tiêu 2030 và Sàn Logistics",
+      "country": "Vietnam",
+      "policy_type": "regulation",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "infrastructure",
+        "cost",
+        "environment",
+        "digital"
+      ],
+      "entities": [
+        "Đà Nẵng",
+        "Quốc hội",
+        "Nghị quyết 36"
+      ],
+      "keywords": [
+        "cơ chế thu hút đầu tư",
+        "hạ tầng logistics",
+        "thu hồi đất",
+        "logistics xanh",
+        "logistics công nghệ cao",
+        "Nghị quyết 36"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "regulation",
+      "importance_score": 0.8,
+      "time_range": "ongoing",
+      "entities_normalized": [
+        "da nang",
+        "national assembly",
+        "resolution 36"
+      ]
+    }
+  },
+  {
+    "id": "rag_0004_02",
+    "content": "Đà Nẵng đặt mục tiêu đến năm 2030: các ga vận tải đạt tốc độ tăng trưởng 10%/năm; logistics đóng góp khoảng 15% GRDP; hoàn thành mô hình trung tâm logistics sân bay; và triển khai hiệu quả các dự án cảng biển, đường sắt, logistics đa phương thức.",
+    "summary": "Đà Nẵng's 2030 logistics goals: 10% annual growth for transport stations, 15% GRDP contribution from logistics, completion of airport logistics hub, and effective implementation of seaport, railway, and multimodal logistics projects.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Đà Nẵng: 2030 Logistics Targets",
+      "section": "Thành phố Đà Nẵng",
+      "subsection": "Kiến nghị chính sách, Mục tiêu 2030 và Sàn Logistics",
+      "country": "Vietnam",
+      "policy_type": "strategy",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "infrastructure",
+        "cost",
+        "trade"
+      ],
+      "entities": [
+        "Đà Nẵng"
+      ],
+      "keywords": [
+        "tăng trưởng GRDP",
+        "trung tâm logistics sân bay",
+        "logistics đa phương thức",
+        "mục tiêu 2030"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "strategy",
+      "importance_score": 0.9,
+      "time_range": "2030",
+      "entities_normalized": [
+        "da nang"
+      ]
+    }
+  },
+  {
+    "id": "rag_0004_03",
+    "content": "Thành phố Đà Nẵng chuẩn bị ra mắt Sàn Logistics Đà Nẵng. Sàn này nhằm mục đích kết nối doanh nghiệp, chia sẻ dữ liệu, tối ưu chi phí và thúc đẩy thương mại, du lịch, vận tải trong khu vực.",
+    "summary": "Đà Nẵng is launching a Logistics Exchange to: connect businesses, facilitate data sharing, optimize costs, and boost trade, tourism, and transport in the region.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Đà Nẵng: Launch of Logistics Exchange",
+      "section": "Thành phố Đà Nẵng",
+      "subsection": "Kiến nghị chính sách, Mục tiêu 2030 và Sàn Logistics",
+      "country": "Vietnam",
+      "policy_type": "infrastructure",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "digital",
+        "cost",
+        "trade"
+      ],
+      "entities": [
+        "Đà Nẵng",
+        "Sàn Logistics Đà Nẵng"
+      ],
+      "keywords": [
+        "Sàn Logistics Đà Nẵng",
+        "kết nối doanh nghiệp",
+        "chia sẻ dữ liệu",
+        "tối ưu chi phí"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "infrastructure",
+      "importance_score": 0.7,
+      "time_range": "ongoing",
+      "entities_normalized": [
+        "da nang",
+        "da nang logistics exchange"
+      ]
+    }
+  },
+  {
+    "id": "rag_0005_01",
+    "content": "Tại Diễn đàn Logistics Việt Nam 2025 (29/11/2025), Thủ tướng Phạm Minh Chính khẳng định Đảng và Nhà nước rất quan tâm phát triển Logistics thông qua nhiều nghị quyết và chủ trương. Các nghị quyết của Bộ Chính trị về phát triển vùng luôn có nội dung quan trọng về Logistics, được Quốc hội và Chính phủ cụ thể hóa bằng các chương trình hành động, đầu tư nguồn lực và xây dựng cơ chế chính sách.",
+    "summary": "At Vietnam Logistics Forum 2025 (2025-11-29), PM Phạm Minh Chính stated the Party and State prioritize logistics development via resolutions and policies. Politburo resolutions on regional development include logistics, implemented by National Assembly and Government through action programs, resource investment, and policy mechanisms.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "PM's Address: National Commitment to Logistics Development",
+      "section": "Chỉ đạo của Thủ tướng về Logistics Quốc gia",
+      "subsection": "Tầm quan trọng và Hiện trạng phát triển Logistics",
+      "country": "Vietnam",
+      "policy_type": "global_policy",
+      "transport_type": "none",
+      "impact_type": [
+        "infrastructure",
+        "compliance",
+        "trade"
+      ],
+      "entities": [
+        "Diễn đàn Logistics Việt Nam 2025",
+        "Thủ tướng Phạm Minh Chính",
+        "Đảng và Nhà nước",
+        "Bộ Chính trị",
+        "Quốc hội",
+        "Chính phủ"
+      ],
+      "keywords": [
+        "phát triển Logistics",
+        "nghị quyết",
+        "chủ trương",
+        "quy hoạch phát triển vùng",
+        "cơ chế chính sách",
+        "phát triển hạ tầng"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "global_policy",
+      "importance_score": 0.9,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "vietnam logistics forum 2025",
+        "pham minh chinh",
+        "party and state",
+        "politburo",
+        "national assembly",
+        "government"
+      ]
+    }
+  },
+  {
+    "id": "rag_0005_02",
+    "content": "Thủ tướng Phạm Minh Chính nhận định rằng những kết quả đạt được trong phát triển logistics rất đáng ghi nhận. Tuy nhiên, ngành logistics Việt Nam vẫn còn nhiều dư địa phát triển và chưa xứng tầm với ưu thế về vị trí địa - chính trị và địa - kinh tế của đất nước.",
+    "summary": "PM Phạm Minh Chính noted significant logistics development achievements in Vietnam. However, the sector has substantial growth potential and has not yet fully leveraged Vietnam's geo-political and geo-economic advantages.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "PM's Assessment: Vietnam Logistics Sector's Potential",
+      "section": "Chỉ đạo của Thủ tướng về Logistics Quốc gia",
+      "subsection": "Tầm quan trọng và Hiện trạng phát triển Logistics",
+      "country": "Vietnam",
+      "policy_type": "report",
+      "transport_type": "none",
+      "impact_type": [
+        "trade"
+      ],
+      "entities": [
+        "Thủ tướng Phạm Minh Chính",
+        "ngành logistics Việt Nam"
+      ],
+      "keywords": [
+        "phát triển logistics",
+        "dư địa phát triển",
+        "vị trí địa - chính trị",
+        "vị trí địa - kinh tế"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "fact",
+      "importance_score": 0.8,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "pham minh chinh",
+        "vietnam logistics sector"
+      ]
+    }
+  },
+  {
+    "id": "rag_0006_01",
+    "content": "Để đạt mục tiêu tăng trưởng GDP bình quân trên 10%/năm trong 5 năm tới, ngành logistics Việt Nam phải phấn đấu đạt tốc độ tăng trưởng trung bình hằng năm 15-16%. Tốc độ này gấp 1,5 lần mức tăng trưởng GDP chung của cả nước.",
+    "summary": "Vietnam's logistics sector must grow 15-16% annually (1.5x national GDP growth) for the next 5 years to support the overall GDP growth target of >10% annually.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "National Logistics Growth Targets (Next 5 Years)",
+      "section": "Chỉ đạo của Thủ tướng về Logistics Quốc gia",
+      "subsection": "Mục tiêu tăng trưởng và Giải pháp chính sách",
+      "country": "Vietnam",
+      "policy_type": "strategy",
+      "transport_type": "none",
+      "impact_type": [
+        "cost",
+        "trade"
+      ],
+      "entities": [
+        "GDP",
+        "ngành logistics Việt Nam"
+      ],
+      "keywords": [
+        "mục tiêu tăng trưởng GDP",
+        "tốc độ tăng trưởng logistics"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "strategy",
+      "importance_score": 0.9,
+      "time_range": "next 5 years",
+      "entities_normalized": [
+        "vietnam",
+        "gdp",
+        "logistics sector"
+      ]
+    }
+  },
+  {
+    "id": "rag_0006_02",
+    "content": "Ngành logistics Việt Nam đặt mục tiêu nâng tỷ trọng giá trị tăng thêm của dịch vụ logistics trong GDP đạt 6-7%. Đồng thời, chi phí logistics cần được kéo giảm xuống mức trung bình của thế giới, khoảng 11-12%.",
+    "summary": "Vietnam's logistics sector aims to: increase its value-added contribution to GDP to 6-7%, and reduce logistics costs to the global average of 11-12% of GDP.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Vietnam Logistics: GDP Contribution and Cost Reduction Goals",
+      "section": "Chỉ đạo của Thủ tướng về Logistics Quốc gia",
+      "subsection": "Mục tiêu tăng trưởng và Giải pháp chính sách",
+      "country": "Vietnam",
+      "policy_type": "strategy",
+      "transport_type": "none",
+      "impact_type": [
+        "cost",
+        "trade"
+      ],
+      "entities": [
+        "GDP",
+        "ngành logistics Việt Nam"
+      ],
+      "keywords": [
+        "tỷ trọng giá trị tăng thêm",
+        "giảm chi phí logistics"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "strategy",
+      "importance_score": 0.9,
+      "time_range": "ongoing",
+      "entities_normalized": [
+        "vietnam",
+        "gdp",
+        "logistics sector"
+      ]
+    }
+  },
+  {
+    "id": "rag_0006_03",
+    "content": "Thủ tướng yêu cầu hoàn thiện thể chế, cơ chế chính sách logistics để đảm bảo tính ổn định, đồng bộ, minh bạch và khả thi. Mục tiêu là giảm mạnh thủ tục hành chính và các rào cản, từ đó giảm chi phí thực thi và tuân thủ cho người dân và doanh nghiệp. Thủ tướng nhấn mạnh đây là giải pháp rất quan trọng.",
+    "summary": "PM's first key solution: improve logistics policies/institutions for stability, consistency, transparency, and feasibility. Aim: significantly reduce administrative procedures and barriers to lower compliance costs for citizens and businesses.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "PM's Directive: Improve Logistics Policies and Reduce Costs",
+      "section": "Chỉ đạo của Thủ tướng về Logistics Quốc gia",
+      "subsection": "Mục tiêu tăng trưởng và Giải pháp chính sách",
+      "country": "Vietnam",
+      "policy_type": "regulation",
+      "transport_type": "none",
+      "impact_type": [
+        "cost",
+        "compliance",
+        "trade"
+      ],
+      "entities": [
+        "Thủ tướng",
+        "ngành logistics"
+      ],
+      "keywords": [
+        "hoàn thiện thể chế",
+        "cơ chế chính sách logistics",
+        "giảm thủ tục hành chính",
+        "giảm chi phí tuân thủ"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "global_policy",
+      "importance_score": 1.0,
+      "time_range": "ongoing",
+      "entities_normalized": [
+        "prime minister",
+        "logistics sector"
+      ]
+    }
+  },
+  {
+    "id": "rag_0007_01",
+    "content": "Giải pháp thứ hai là phát triển hạ tầng logistics xanh, số, thông minh và hiện đại. Điều này bao gồm việc kết nối cơ sở dữ liệu logistics với hệ thống Một cửa quốc gia để tăng cường hiệu quả và minh bạch.",
+    "summary": "Second solution: develop green, digital, smart, modern logistics infrastructure. This includes integrating logistics databases with the National Single Window system for enhanced efficiency and transparency.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "PM's Directive: Develop Green, Digital Logistics Infrastructure",
+      "section": "Chỉ đạo của Thủ tướng về Logistics Quốc gia",
+      "subsection": "Giải pháp Hạ tầng và Nguồn nhân lực",
+      "country": "Vietnam",
+      "policy_type": "strategy",
+      "transport_type": "none",
+      "impact_type": [
+        "infrastructure",
+        "digital",
+        "environment",
+        "compliance"
+      ],
+      "entities": [
+        "Một cửa quốc gia"
+      ],
+      "keywords": [
+        "hạ tầng logistics xanh",
+        "logistics số",
+        "logistics thông minh",
+        "kết nối cơ sở dữ liệu",
+        "Một cửa quốc gia"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "infrastructure",
+      "importance_score": 0.9,
+      "time_range": "ongoing",
+      "entities_normalized": [
+        "national single window",
+        "logistics sector"
+      ]
+    }
+  },
+  {
+    "id": "rag_0007_02",
+    "content": "Giải pháp thứ hai cũng nhấn mạnh tăng cường hợp tác quốc tế về logistics xanh và logistics carbon thấp. Mục tiêu là duy trì tỷ trọng giá trị gia tăng ở mức cao, khoảng 20-25% vào năm 2030.",
+    "summary": "Second solution also emphasizes: enhanced international cooperation on green and low-carbon logistics. Goal: maintain high value-added proportion, targeting 20-25% by 2030.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "PM's Directive: International Cooperation for Green Logistics",
+      "section": "Chỉ đạo của Thủ tướng về Logistics Quốc gia",
+      "subsection": "Giải pháp Hạ tầng và Nguồn nhân lực",
+      "country": "Vietnam",
+      "policy_type": "strategy",
+      "transport_type": "none",
+      "impact_type": [
+        "environment",
+        "trade"
+      ],
+      "entities": [
+        "logistics xanh",
+        "logistics carbon thấp"
+      ],
+      "keywords": [
+        "hợp tác quốc tế",
+        "logistics carbon thấp",
+        "giá trị gia tăng"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "global_policy",
+      "importance_score": 0.8,
+      "time_range": "2030",
+      "entities_normalized": [
+        "logistics sector"
+      ]
+    }
+  },
+  {
+    "id": "rag_0008_01",
+    "content": "Giải pháp thứ ba là đào tạo nguồn nhân lực phục vụ phát triển logistics xanh, số, thông minh và hiện đại. Thủ tướng nhấn mạnh \"Con người vẫn là trung tâm, chủ thể, nguồn lực cho sự phát triển và chúng ta phải đầu tư xứng đáng\".",
+    "summary": "Third solution: train human resources for green, digital, smart, modern logistics development. PM emphasizes: 'People remain the center, subject, and resource for development, requiring worthy investment.'",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "PM's Directive: Human Resource Training for Modern Logistics",
+      "section": "Chỉ đạo của Thủ tướng về Logistics Quốc gia",
+      "subsection": "Giải pháp Hạ tầng và Nguồn nhân lực",
+      "country": "Vietnam",
+      "policy_type": "strategy",
+      "transport_type": "none",
+      "impact_type": [
+        "cost",
+        "digital",
+        "trade"
+      ],
+      "entities": [
+        "Thủ tướng Chính phủ"
+      ],
+      "keywords": [
+        "nguồn nhân lực",
+        "đào tạo",
+        "logistics xanh",
+        "logistics số",
+        "logistics thông minh"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "strategy",
+      "importance_score": 0.9,
+      "time_range": "ongoing",
+      "entities_normalized": [
+        "prime minister",
+        "logistics sector"
+      ]
+    }
+  },
+  {
+    "id": "rag_0008_02",
+    "content": "Giải pháp thứ ba cũng bao gồm phát triển các doanh nghiệp logistics lớn, đa quốc gia để tham gia chuỗi giá trị toàn cầu. Cần kết hợp giữa nhà nước với tư nhân trong đào tạo, liên kết giữa nhà trường với doanh nghiệp và với yêu cầu phát triển của xã hội.",
+    "summary": "Third solution also involves: developing large, multinational logistics enterprises for global value chain participation. Requires public-private partnership in training, linking schools with businesses, and societal development needs.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "PM's Directive: Develop Large Logistics Enterprises and Public-Private Training",
+      "section": "Chỉ đạo của Thủ tướng về Logistics Quốc gia",
+      "subsection": "Giải pháp Hạ tầng và Nguồn nhân lực",
+      "country": "Vietnam",
+      "policy_type": "strategy",
+      "transport_type": "none",
+      "impact_type": [
+        "cost",
+        "digital",
+        "trade"
+      ],
+      "entities": [
+        "doanh nghiệp logistics"
+      ],
+      "keywords": [
+        "doanh nghiệp logistics",
+        "chuỗi giá trị toàn cầu",
+        "hợp tác công tư",
+        "đào tạo"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "strategy",
+      "importance_score": 0.8,
+      "time_range": "ongoing",
+      "entities_normalized": [
+        "logistics sector"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0003_13_1",
+    "content": "Hải Phòng và Đà Nẵng được khuyến khích đi đầu trong phát triển logistics, tận dụng các cơ chế, chính sách hiện có. Đặc biệt, Đà Nẵng cần phát huy lợi thế của Khu thương mại tự do đầu tiên của cả nước, hoàn thiện kết cấu hạ tầng và thúc đẩy phát triển dịch vụ logistics để bắt kịp xu thế phát triển của khu vực và thế giới.",
+    "summary": "Hải Phòng, Đà Nẵng: tiên phong phát triển logistics. Đà Nẵng: khai thác Khu thương mại tự do, hoàn thiện hạ tầng, thúc đẩy dịch vụ logistics, hội nhập quốc tế.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Hải Phòng, Đà Nẵng Phát Triển Logistics và Khu Thương Mại Tự Do",
+      "section": "Nhiệm Vụ Cụ Thể",
+      "subsection": "Hải Phòng và Đà Nẵng",
+      "country": "Vietnam",
+      "policy_type": "strategy",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "infrastructure",
+        "trade",
+        "digital"
+      ],
+      "entities": [
+        "Hải Phòng",
+        "Đà Nẵng",
+        "Khu thương mại tự do"
+      ],
+      "keywords": [
+        "Hải Phòng",
+        "Đà Nẵng",
+        "Khu thương mại tự do",
+        "logistics thông minh",
+        "hạ tầng logistics",
+        "thu hút đầu tư"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "strategy",
+      "importance_score": 0.8,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "hai phong",
+        "da nang",
+        "khu thuong mai tu do",
+        "free trade zone"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0003_13_2",
+    "content": "Đà Nẵng cần chủ động quy hoạch trung tâm logistics vùng, thu hút đầu tư và triển khai mô hình \"đô thị logistics thông minh\". Việc này nhằm phát huy tối đa lợi thế của Khu thương mại tự do, góp phần nâng cao năng lực cạnh tranh logistics của thành phố và cả nước.",
+    "summary": "Đà Nẵng: quy hoạch trung tâm logistics vùng, thu hút đầu tư, triển khai \"đô thị logistics thông minh\", phát huy Khu thương mại tự do.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Hải Phòng, Đà Nẵng Phát Triển Logistics và Khu Thương Mại Tự Do",
+      "section": "Nhiệm Vụ Cụ Thể",
+      "subsection": "Hải Phòng và Đà Nẵng",
+      "country": "Vietnam",
+      "policy_type": "strategy",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "infrastructure",
+        "trade",
+        "digital"
+      ],
+      "entities": [
+        "Hải Phòng",
+        "Đà Nẵng",
+        "Khu thương mại tự do"
+      ],
+      "keywords": [
+        "Hải Phòng",
+        "Đà Nẵng",
+        "Khu thương mại tự do",
+        "logistics thông minh",
+        "hạ tầng logistics",
+        "thu hút đầu tư"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "strategy",
+      "importance_score": 0.85,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "da nang",
+        "khu thuong mai tu do",
+        "free trade zone",
+        "do thi logistics thong minh",
+        "smart logistics city"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0003_14_1",
+    "content": "Các bộ ngành, địa phương và cơ quan liên quan cần tập trung xây dựng cơ sở dữ liệu logistics quốc gia. Cơ sở dữ liệu này sẽ kết nối với các hệ thống số hóa quan trọng như Cơ chế một cửa quốc gia, C/O điện tử, hải quan số, cảng thông minh và vận tải đa phương thức số hóa.",
+    "summary": "Xây dựng cơ sở dữ liệu logistics quốc gia. Kết nối với: Cơ chế một cửa quốc gia, C/O điện tử, hải quan số, cảng thông minh, vận tải đa phương thức số hóa.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Xây Dựng Cơ Sở Dữ Liệu Logistics Quốc Gia và Chuyển Đổi Số",
+      "section": "Nhiệm Vụ Cụ Thể",
+      "subsection": "Chuyển Đổi Số Toàn Diện",
+      "country": "Vietnam",
+      "policy_type": "strategy",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "digital",
+        "compliance",
+        "cost"
+      ],
+      "entities": [
+        "Cơ chế một cửa quốc gia",
+        "C/O điện tử",
+        "hải quan số",
+        "cảng thông minh",
+        "Chiến lược quốc gia về chuyển đổi số"
+      ],
+      "keywords": [
+        "cơ sở dữ liệu logistics",
+        "chuyển đổi số",
+        "Cơ chế một cửa",
+        "thủ tục hành chính trực tuyến",
+        "dịch vụ công",
+        "vận tải đa phương thức số hóa"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "strategy",
+      "importance_score": 0.9,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "co che mot cua quoc gia",
+        "national single window",
+        "c/o dien tu",
+        "e-co",
+        "hai quan so",
+        "digital customs",
+        "cang thong minh",
+        "smart port",
+        "van tai da phuong thuc so hoa",
+        "digital multimodal transport"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0003_14_2",
+    "content": "Mục tiêu là nâng cao tỉ lệ thủ tục hành chính xử lý trực tuyến, cải thiện chất lượng dịch vụ công trực tuyến và tăng mức độ hài lòng của người dân. Logistics sẽ được ưu tiên trong Chiến lược quốc gia về chuyển đổi số, thúc đẩy chuyển đổi số toàn diện để phục vụ doanh nghiệp và người dân tốt nhất.",
+    "summary": "Nâng cao: tỉ lệ thủ tục hành chính trực tuyến, chất lượng dịch vụ công trực tuyến, hài lòng người dân. Logistics: ngành ưu tiên trong Chiến lược quốc gia về chuyển đổi số.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Xây Dựng Cơ Sở Dữ Liệu Logistics Quốc Gia và Chuyển Đổi Số",
+      "section": "Nhiệm Vụ Cụ Thể",
+      "subsection": "Chuyển Đổi Số Toàn Diện",
+      "country": "Vietnam",
+      "policy_type": "strategy",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "digital",
+        "compliance",
+        "cost"
+      ],
+      "entities": [
+        "Cơ chế một cửa quốc gia",
+        "C/O điện tử",
+        "hải quan số",
+        "cảng thông minh",
+        "Chiến lược quốc gia về chuyển đổi số"
+      ],
+      "keywords": [
+        "cơ sở dữ liệu logistics",
+        "chuyển đổi số",
+        "Cơ chế một cửa",
+        "thủ tục hành chính trực tuyến",
+        "dịch vụ công",
+        "vận tải đa phương thức số hóa"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "strategy",
+      "importance_score": 0.85,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "chien luoc quoc gia ve chuyen doi so",
+        "national digital transformation strategy"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0003_15",
+    "content": "Các chủ thể liên quan được khuyến khích hợp tác đầu tư logistics dựa trên các nguyên tắc: bình đẳng, cùng phát triển, cùng có lợi, cùng có trách nhiệm với xã hội, người lao động và bảo vệ môi trường. Mục tiêu là đảm bảo lợi ích hài hòa và chia sẻ rủi ro.",
+    "summary": "Nguyên tắc hợp tác đầu tư logistics: bình đẳng, cùng phát triển, cùng có lợi, trách nhiệm xã hội, bảo vệ môi trường, hài hòa lợi ích, chia sẻ rủi ro.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Nguyên Tắc Hợp Tác Đầu Tư Logistics Bền Vững",
+      "section": "Nhiệm Vụ Cụ Thể",
+      "subsection": "Hợp Tác Đầu Tư",
+      "country": "Vietnam",
+      "policy_type": "strategy",
+      "transport_type": "none",
+      "impact_type": [
+        "environment",
+        "cost"
+      ],
+      "entities": [],
+      "keywords": [
+        "hợp tác đầu tư",
+        "logistics",
+        "bình đẳng",
+        "phát triển bền vững",
+        "trách nhiệm xã hội",
+        "bảo vệ môi trường"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "strategy",
+      "importance_score": 0.7,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "logistics"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0004_00_1",
+    "content": "Chính phủ Việt Nam cam kết thực hiện các giải pháp và chính sách để đưa đất nước trở thành trung tâm dịch vụ logistics hàng đầu khu vực và thế giới. Phương châm hành động là \"Nhà nước kiến tạo, doanh nghiệp tiên phong, công tư đồng hành, đất nước phát triển, nhân dân hạnh phúc\". Chính phủ cam kết giữ vững ổn định chính trị - xã hội và kinh tế vĩ mô, đồng thời chuyển đổi nền hành chính từ quản lý sang phục vụ và kiến tạo phát triển.",
+    "summary": "Việt Nam: mục tiêu trung tâm logistics hàng đầu khu vực/thế giới. Phương châm: Nhà nước kiến tạo, doanh nghiệp tiên phong, công tư đồng hành. Cam kết: ổn định chính trị-xã hội, kinh tế vĩ mô, chuyển đổi hành chính sang phục vụ.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Government Commitments for Vietnam's Logistics Development Strategy",
+      "section": "Logistics Development Strategy",
+      "subsection": "Cam kết của Chính phủ về phát triển logistics",
+      "country": "Vietnam",
+      "policy_type": "strategy",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "cost",
+        "compliance",
+        "infrastructure",
+        "environment"
+      ],
+      "entities": [
+        "Chính phủ",
+        "Thủ tướng Chính phủ"
+      ],
+      "keywords": [
+        "logistics",
+        "phát triển kinh tế",
+        "chính sách",
+        "hạ tầng",
+        "nhân lực",
+        "chuỗi cung ứng xanh",
+        "môi trường đầu tư"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "strategy",
+      "importance_score": 0.95,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "chinh phu",
+        "government",
+        "thu tuong chinh phu",
+        "prime minister"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0004_00_2",
+    "content": "Chính phủ sẽ tiếp tục quyết liệt thực hiện ba đột phá chiến lược về thể chế, hạ tầng và nhân lực. Đồng thời, sẽ phát triển mạnh các chuỗi cung ứng xanh, nhằm giảm chi phí tuân thủ và chi phí đầu vào trong ngành logistics.",
+    "summary": "Chính phủ: 3 đột phá chiến lược (thể chế, hạ tầng, nhân lực). Phát triển chuỗi cung ứng xanh. Mục tiêu: giảm chi phí tuân thủ, chi phí đầu vào logistics.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Government Commitments for Vietnam's Logistics Development Strategy",
+      "section": "Logistics Development Strategy",
+      "subsection": "Cam kết của Chính phủ về phát triển logistics",
+      "country": "Vietnam",
+      "policy_type": "strategy",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "cost",
+        "compliance",
+        "infrastructure",
+        "environment"
+      ],
+      "entities": [
+        "Chính phủ",
+        "Thủ tướng Chính phủ"
+      ],
+      "keywords": [
+        "logistics",
+        "phát triển kinh tế",
+        "chính sách",
+        "hạ tầng",
+        "nhân lực",
+        "chuỗi cung ứng xanh",
+        "môi trường đầu tư"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "strategy",
+      "importance_score": 0.9,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "chinh phu",
+        "government",
+        "chuoi cung ung xanh",
+        "green supply chain"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0004_00_3",
+    "content": "Chính phủ cam kết xây dựng môi trường đầu tư kinh doanh lành mạnh, công bằng, bình đẳng, công khai, minh bạch. Cơ chế chính sách sẽ ổn định, kiến tạo, có tính cạnh tranh và dự báo cao, với thực thi minh bạch và trách nhiệm giải trình. Khuyến khích sáng tạo, bảo vệ quyền lợi hợp pháp của các chủ thể, và tiếp tục đầu tư vào quy hoạch không gian phát triển cùng kết cấu hạ tầng hiện đại, thích ứng biến đổi khí hậu.",
+    "summary": "Chính phủ: xây dựng môi trường đầu tư kinh doanh lành mạnh, công bằng, minh bạch. Cơ chế chính sách: ổn định, kiến tạo, cạnh tranh, dự báo cao, thực thi minh bạch. Đầu tư: quy hoạch không gian, hạ tầng hiện đại, thích ứng biến đổi khí hậu.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Government Commitments for Vietnam's Logistics Development Strategy",
+      "section": "Logistics Development Strategy",
+      "subsection": "Cam kết của Chính phủ về phát triển logistics",
+      "country": "Vietnam",
+      "policy_type": "strategy",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "cost",
+        "compliance",
+        "infrastructure",
+        "environment"
+      ],
+      "entities": [
+        "Chính phủ",
+        "Thủ tướng Chính phủ"
+      ],
+      "keywords": [
+        "logistics",
+        "phát triển kinh tế",
+        "chính sách",
+        "hạ tầng",
+        "nhân lực",
+        "chuỗi cung ứng xanh",
+        "môi trường đầu tư"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "strategy",
+      "importance_score": 0.85,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "chinh phu",
+        "government",
+        "moi truong dau tu kinh doanh",
+        "business investment environment",
+        "ket cau ha tang",
+        "infrastructure"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0004_01_1",
+    "content": "Chính phủ Việt Nam kiên định phương châm hành động \"5 thông\" bao gồm: Thể chế thông thoáng, Hạ tầng thông suốt, Quản trị thông minh, Cách làm thông dụng, và Hợp tác thông hiểu. Mục tiêu là đưa logistics trở thành ngành kinh tế quan trọng, góp phần đưa Việt Nam vào nhóm 30 nước đứng đầu thế giới về Chỉ số Năng lực logistics (LPI) vào năm 2035.",
+    "summary": "Chính phủ Việt Nam: phương châm \"5 thông\" (Thể chế, Hạ tầng, Quản trị, Cách làm, Hợp tác). Mục tiêu: logistics ngành kinh tế quan trọng, Việt Nam top 30 LPI thế giới vào 2035.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "\"5 Thông\" Motto, LPI Goal, and Logistics Business Development",
+      "section": "Logistics Development Strategy",
+      "subsection": "Phương châm \"5 thông\" và vai trò doanh nghiệp logistics",
+      "country": "Vietnam",
+      "policy_type": "strategy",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "digital",
+        "trade",
+        "compliance",
+        "infrastructure"
+      ],
+      "entities": [
+        "Chính phủ",
+        "Thủ tướng Chính phủ",
+        "Hiệp hội Doanh nghiệp dịch vụ Logistics Việt Nam (VLA)",
+        "Hiệp hội Phát triển nhân lực Logistics Việt Nam (VALOMA)",
+        "Chỉ số Năng lực logistics (LPI)"
+      ],
+      "keywords": [
+        "logistics",
+        "5 thông",
+        "LPI",
+        "chuyển đổi số",
+        "chuyển đổi xanh",
+        "hợp tác quốc tế",
+        "VLA",
+        "VALOMA"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "strategy",
+      "importance_score": 0.95,
+      "time_range": "2025-2035",
+      "entities_normalized": [
+        "chinh phu",
+        "government",
+        "chi so nang luc logistics",
+        "logistics performance index",
+        "lpi"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0004_01_2",
+    "content": "Thủ tướng Chính phủ kêu gọi cộng đồng doanh nghiệp logistics tiếp tục đổi mới quản trị, liên kết chuỗi, đẩy mạnh chuyển đổi số và chuyển đổi xanh. Các doanh nghiệp cần phát huy tinh thần tự lực, tự cường, đổi mới, sáng tạo, đoàn kết, hợp tác để vươn ra khu vực và thế giới.",
+    "summary": "Thủ tướng kêu gọi doanh nghiệp logistics: đổi mới quản trị, liên kết chuỗi, chuyển đổi số, chuyển đổi xanh. Phát huy tinh thần tự lực, sáng tạo, hợp tác, vươn ra quốc tế.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "\"5 Thông\" Motto, LPI Goal, and Logistics Business Development",
+      "section": "Logistics Development Strategy",
+      "subsection": "Phương châm \"5 thông\" và vai trò doanh nghiệp logistics",
+      "country": "Vietnam",
+      "policy_type": "strategy",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "digital",
+        "trade",
+        "compliance",
+        "infrastructure"
+      ],
+      "entities": [
+        "Chính phủ",
+        "Thủ tướng Chính phủ",
+        "Hiệp hội Doanh nghiệp dịch vụ Logistics Việt Nam (VLA)",
+        "Hiệp hội Phát triển nhân lực Logistics Việt Nam (VALOMA)",
+        "Chỉ số Năng lực logistics (LPI)"
+      ],
+      "keywords": [
+        "logistics",
+        "5 thông",
+        "LPI",
+        "chuyển đổi số",
+        "chuyển đổi xanh",
+        "hợp tác quốc tế",
+        "VLA",
+        "VALOMA"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "strategy",
+      "importance_score": 0.8,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "thu tuong chinh phu",
+        "prime minister",
+        "doanh nghiep logistics",
+        "logistics businesses"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0004_01_3",
+    "content": "Hiệp hội Doanh nghiệp dịch vụ Logistics Việt Nam (VLA), Hiệp hội Phát triển nhân lực Logistics Việt Nam (VALOMA) và các hiệp hội logistics địa phương đóng vai trò quan trọng. Họ là cầu nối, góp ý chính sách, hỗ trợ đào tạo và xúc tiến thương mại dịch vụ logistics ra thị trường quốc tế.",
+    "summary": "VLA, VALOMA, hiệp hội logistics địa phương: cầu nối, góp ý chính sách, hỗ trợ đào tạo, xúc tiến thương mại dịch vụ logistics quốc tế.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "\"5 Thông\" Motto, LPI Goal, and Logistics Business Development",
+      "section": "Logistics Development Strategy",
+      "subsection": "Phương châm \"5 thông\" và vai trò doanh nghiệp logistics",
+      "country": "Vietnam",
+      "policy_type": "strategy",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "digital",
+        "trade",
+        "compliance",
+        "infrastructure"
+      ],
+      "entities": [
+        "Chính phủ",
+        "Thủ tướng Chính phủ",
+        "Hiệp hội Doanh nghiệp dịch vụ Logistics Việt Nam (VLA)",
+        "Hiệp hội Phát triển nhân lực Logistics Việt Nam (VALOMA)",
+        "Chỉ số Năng lực logistics (LPI)"
+      ],
+      "keywords": [
+        "logistics",
+        "5 thông",
+        "LPI",
+        "chuyển đổi số",
+        "chuyển đổi xanh",
+        "hợp tác quốc tế",
+        "VLA",
+        "VALOMA"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "fact",
+      "importance_score": 0.75,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "hiep hoi doanh nghiep dich vu logistics viet nam",
+        "vietnam logistics business association",
+        "vla",
+        "hiep hoi phat trien nhan luc logistics viet nam",
+        "vietnam association for logistics human resource development",
+        "valoma"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0004_02_1",
+    "content": "Việt Nam có lợi thế lớn để ngành logistics phát triển bứt phá, hội nhập và dẫn đầu khu vực. Điều này đòi hỏi tầm nhìn xa, tư duy sâu sắc và hành động quyết đoán. Các nguyên tắc định hướng bao gồm: nguồn lực từ tư duy và tầm nhìn, động lực từ đổi mới và sáng tạo, sức mạnh từ nhân dân và doanh nghiệp. Mục tiêu là biến tiềm năng và lợi thế thành sản phẩm cụ thể.",
+    "summary": "Việt Nam: tiềm năng logistics bứt phá, dẫn đầu khu vực. Yêu cầu: tầm nhìn, tư duy, đổi mới, sáng tạo, sức mạnh từ nhân dân/doanh nghiệp. Mục tiêu: biến tiềm năng thành sản phẩm.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Vietnam's Potential and Collaborative Logistics Ecosystem Development",
+      "section": "Logistics Development Strategy",
+      "subsection": "Tiềm năng và hợp tác phát triển logistics quốc gia",
+      "country": "Vietnam",
+      "policy_type": "strategy",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "trade",
+        "infrastructure",
+        "compliance"
+      ],
+      "entities": [
+        "Chính phủ",
+        "các bộ, ngành, địa phương",
+        "các tổ chức quốc tế",
+        "cộng đồng doanh nghiệp"
+      ],
+      "keywords": [
+        "logistics",
+        "tiềm năng",
+        "hội nhập",
+        "hệ sinh thái logistics",
+        "hợp tác",
+        "Đông Nam Á",
+        "châu Á"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "strategy",
+      "importance_score": 0.85,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "vietnam",
+        "logistics"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0004_02_2",
+    "content": "Sự phát triển logistics quốc gia đòi hỏi sự vào cuộc đồng bộ của cả hệ thống chính trị, phối hợp chặt chẽ giữa các bộ, ngành, địa phương, tổ chức quốc tế và cộng đồng doanh nghiệp. Các bên liên quan cần cùng lắng nghe, thấu hiểu, chia sẻ tầm nhìn và hành động để xây dựng thành công hệ sinh thái logistics quốc gia. Mục tiêu cuối cùng là đưa Việt Nam trở thành trung tâm dịch vụ logistics hàng đầu khu vực Đông Nam Á, châu Á và thế giới.",
+    "summary": "Phát triển logistics quốc gia: hợp tác hệ thống chính trị, bộ ngành, địa phương, tổ chức quốc tế, doanh nghiệp. Xây dựng hệ sinh thái logistics quốc gia. Mục tiêu: Việt Nam trung tâm logistics hàng đầu Đông Nam Á, châu Á, thế giới.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Vietnam's Potential and Collaborative Logistics Ecosystem Development",
+      "section": "Logistics Development Strategy",
+      "subsection": "Tiềm năng và hợp tác phát triển logistics quốc gia",
+      "country": "Vietnam",
+      "policy_type": "strategy",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "trade",
+        "infrastructure",
+        "compliance"
+      ],
+      "entities": [
+        "Chính phủ",
+        "các bộ, ngành, địa phương",
+        "các tổ chức quốc tế",
+        "cộng đồng doanh nghiệp"
+      ],
+      "keywords": [
+        "logistics",
+        "tiềm năng",
+        "hội nhập",
+        "hệ sinh thái logistics",
+        "hợp tác",
+        "Đông Nam Á",
+        "châu Á"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "strategy",
+      "importance_score": 0.9,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "he sinh thai logistics quoc gia",
+        "national logistics ecosystem",
+        "dong nam a",
+        "southeast asia",
+        "chau a",
+        "asia"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0004_03",
+    "content": "Chính phủ Việt Nam đã ban hành Nghị quyết số 389/NQ-CP vào ngày 02/12/2025. Nghị quyết này bổ sung 41 cửa khẩu quốc tế vào danh sách cho phép người nước ngoài nhập cảnh và xuất cảnh bằng thị thực điện tử. Việc bổ sung này dựa trên Điều 2 của Nghị quyết số 127/NQ-CP ngày 14/8/2023, quy định về việc áp dụng cấp thị thực điện tử cho công dân các nước và vùng lãnh thổ.",
+    "summary": "Nghị quyết 389/NQ-CP (02/12/2025): bổ sung 41 cửa khẩu quốc tế cho thị thực điện tử (e-visa). Dựa trên Nghị quyết 127/NQ-CP (14/8/2023) về cấp e-visa.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Resolution 389/NQ-CP: Adding E-visa International Border Gates",
+      "section": "1.2",
+      "subsection": "Bổ sung cửa khẩu quốc tế cho thị thực điện tử",
+      "country": "Vietnam",
+      "policy_type": "decree",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "compliance",
+        "trade"
+      ],
+      "entities": [
+        "Chính phủ",
+        "Nghị quyết số 389/NQ-CP",
+        "Nghị quyết số 127/NQ-CP"
+      ],
+      "keywords": [
+        "thị thực điện tử",
+        "cửa khẩu quốc tế",
+        "nhập cảnh",
+        "xuất cảnh",
+        "chính sách biên giới",
+        "Nghị quyết 389"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "regulation",
+      "importance_score": 0.9,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "chinh phu",
+        "government",
+        "nghi quyet so 389/nq-cp",
+        "resolution 389/nq-cp",
+        "nghi quyet so 127/nq-cp",
+        "resolution 127/nq-cp",
+        "thi thuc dien tu",
+        "e-visa",
+        "cua khau quoc te",
+        "international border gate"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0004_04",
+    "content": "Nghị quyết 389/NQ-CP bổ sung các cửa khẩu hàng không và biên giới đất liền cho thị thực điện tử. Các cửa khẩu hàng không bao gồm: Cảng hàng không quốc tế Long Thành và Gia Bình (áp dụng khi vận hành), Vinh, Chu Lai. Các cửa khẩu biên giới đất liền bao gồm: Đồng Đăng (Lạng Sơn), Lào Cai (Lào Cai), Trà Lĩnh (Cao Bằng), Lóng Sập (Sơn La), Nam Giang (Đà Nẵng), Lệ Thanh (Gia Lai).",
+    "summary": "Nghị quyết 389/NQ-CP: cửa khẩu e-visa. Hàng không: Long Thành, Gia Bình (khi vận hành), Vinh, Chu Lai. Biên giới đất liền: Đồng Đăng (Lạng Sơn), Lào Cai (Lào Cai), Trà Lĩnh (Cao Bằng), Lóng Sập (Sơn La), Nam Giang (Đà Nẵng), Lệ Thanh (Gia Lai).",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "E-visa Air and Land Border Gates (Part 1)",
+      "section": "1.2",
+      "subsection": "Danh sách cửa khẩu đường hàng không và biên giới đất liền (phần 1)",
+      "country": "Vietnam",
+      "policy_type": "decree",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "compliance",
+        "trade",
+        "infrastructure"
+      ],
+      "entities": [
+        "Nghị quyết số 389/NQ-CP",
+        "Cửa khẩu Cảng hàng không quốc tế Long Thành",
+        "Cửa khẩu Cảng hàng không quốc tế Gia Bình",
+        "Cửa khẩu Cảng hàng không quốc tế Vinh",
+        "Cửa khẩu Cảng hàng không quốc tế Chu Lai",
+        "Cửa khẩu quốc tế Đồng Đăng",
+        "Cửa khẩu quốc tế Lào Cai",
+        "Cửa khẩu quốc tế Trà Lĩnh",
+        "Cửa khẩu quốc tế Lóng Sập",
+        "Cửa khẩu quốc tế Nam Giang",
+        "Cửa khẩu quốc tế Lệ Thanh"
+      ],
+      "keywords": [
+        "thị thực điện tử",
+        "cửa khẩu hàng không",
+        "cửa khẩu biên giới đất liền",
+        "Long Thành",
+        "Đồng Đăng",
+        "Lào Cai"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "regulation",
+      "importance_score": 0.8,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "nghi quyet so 389/nq-cp",
+        "resolution 389/nq-cp",
+        "thi thuc dien tu",
+        "e-visa",
+        "cang hang khong quoc te long thanh",
+        "long thanh international airport",
+        "cang hang khong quoc te gia binh",
+        "gia binh international airport",
+        "cang hang khong quoc te vinh",
+        "vinh international airport",
+        "cang hang khong quoc te chu lai",
+        "chu lai international airport",
+        "cua khau quoc te dong dang",
+        "dong dang international border gate",
+        "cua khau quoc te lao cai",
+        "lao cai international border gate",
+        "cua khau quoc te tra linh",
+        "tra linh international border gate",
+        "cua khau quoc te long sap",
+        "long sap international border gate",
+        "cua khau quoc te nam giang",
+        "nam giang international border gate",
+        "cua khau quoc te le thanh",
+        "le thanh international border gate"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0004_05",
+    "content": "Nghị quyết 389/NQ-CP tiếp tục bổ sung các cửa khẩu biên giới đất liền và cửa khẩu cảng cho thị thực điện tử. Các cửa khẩu biên giới đất liền bổ sung gồm: Bình Hiệp (Tây Ninh), Thường Phước (Đồng Tháp), Dinh Bà (Đồng Tháp), Tân Nam (Tây Ninh), Thanh Thủy (Tuyên Quang). Các cửa khẩu cảng bao gồm: Vạn Gia (Quảng Ninh), Diêm Điền (Hưng Yên), Hải Thịnh (Ninh Bình), Ninh Bình (Ninh Bình), Cửa Lò - Bến Thủy (Nghệ An), Sơn Dương (Hà Tĩnh), Gianh (Quảng Trị), Hòn La (Quảng Trị), Cửa Việt (Quảng Trị), Thuận An (Huế).",
+    "summary": "Nghị quyết 389/NQ-CP: cửa khẩu e-visa. Biên giới đất liền: Bình Hiệp (Tây Ninh), Thường Phước (Đồng Tháp), Dinh Bà (Đồng Tháp), Tân Nam (Tây Ninh), Thanh Thủy (Tuyên Quang). Cửa khẩu cảng: Vạn Gia (Quảng Ninh), Diêm Điền (Hưng Yên), Hải Thịnh (Ninh Bình), Ninh Bình (Ninh Bình), Cửa Lò - Bến Thủy (Nghệ An), Sơn Dương (Hà Tĩnh), Gianh (Quảng Trị), Hòn La (Quảng Trị), Cửa Việt (Quảng Trị), Thuận An (Huế).",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "E-visa Land and Sea Border Gates (Part 2)",
+      "section": "1.2",
+      "subsection": "Danh sách cửa khẩu biên giới đất liền (phần 2) và cửa khẩu cảng (phần 1)",
+      "country": "Vietnam",
+      "policy_type": "decree",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "compliance",
+        "trade",
+        "infrastructure"
+      ],
+      "entities": [
+        "Nghị quyết số 389/NQ-CP",
+        "Cửa khẩu quốc tế Bình Hiệp",
+        "Cửa khẩu quốc tế Thường Phước",
+        "Cửa khẩu quốc tế Dinh Bà",
+        "Cửa khẩu quốc tế Tân Nam",
+        "Cửa khẩu quốc tế Thanh Thủy",
+        "Cửa khẩu cảng Vạn Gia",
+        "Cửa khẩu cảng Diêm Điền",
+        "Cửa khẩu cảng Hải Thịnh",
+        "Cửa khẩu cảng Ninh Bình",
+        "Cửa khẩu cảng Cửa Lò - Bến Thủy",
+        "Cửa khẩu cảng Sơn Dương",
+        "Cửa khẩu cảng Gianh",
+        "Cửa khẩu cảng Hòn La",
+        "Cửa khẩu cảng Cửa Việt",
+        "Cửa khẩu cảng Thuận An"
+      ],
+      "keywords": [
+        "thị thực điện tử",
+        "cửa khẩu biên giới đất liền",
+        "cửa khẩu cảng",
+        "Bình Hiệp",
+        "Thường Phước",
+        "Vạn Gia",
+        "Cửa Lò"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "regulation",
+      "importance_score": 0.8,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "nghi quyet so 389/nq-cp",
+        "resolution 389/nq-cp",
+        "thi thuc dien tu",
+        "e-visa",
+        "cua khau quoc te binh hiep",
+        "binh hiep international border gate",
+        "cua khau quoc te thuong phuoc",
+        "thuong phuoc international border gate",
+        "cua khau quoc te dinh ba",
+        "dinh ba international border gate",
+        "cua khau quoc te tan nam",
+        "tan nam international border gate",
+        "cua khau quoc te thanh thuy",
+        "thanh thuy international border gate",
+        "cua khau cang van gia",
+        "van gia port border gate",
+        "cua khau cang diem dien",
+        "diem dien port border gate",
+        "cua khau cang hai thinh",
+        "hai thinh port border gate",
+        "cua khau cang ninh binh",
+        "ninh binh port border gate",
+        "cua khau cang cua lo - ben thuy",
+        "cua lo - ben thuy port border gate",
+        "cua khau cang son duong",
+        "son duong port border gate",
+        "cua khau cang gianh",
+        "gianh port border gate",
+        "cua khau cang hon la",
+        "hon la port border gate",
+        "cua khau cang cua viet",
+        "cua viet port border gate",
+        "cua khau cang thuan an",
+        "thuan an port border gate"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0006_01_1",
+    "content": "Chính phủ Việt Nam ban hành Nghị quyết số 86/NQ-CP vào ngày 4/11/2025. Nghị quyết này nhằm triển khai các nhiệm vụ trọng tâm để thúc đẩy sản xuất, kinh doanh và tăng trưởng kinh tế trong những tháng cuối năm 2025. Các chính sách này có tác động trực tiếp và gián tiếp đến hoạt động logistics.",
+    "summary": "Nghị quyết 86/NQ-CP (4/11/2025) của Chính phủ Việt Nam: Triển khai nhiệm vụ trọng tâm cuối năm 2025. Mục tiêu: Thúc đẩy sản xuất, kinh doanh, tăng trưởng kinh tế. Tác động: Trực tiếp/gián tiếp đến logistics.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Chính sách thúc đẩy kinh tế, logistics quý 4/2025 và Nghị quyết 86/NQ-CP",
+      "section": "2.1",
+      "subsection": "Các chính sách hỗ trợ, thúc đẩy sản xuất, thương mại, xuất nhập khẩu hiệu quả trong quý 4/2025",
+      "country": "Vietnam",
+      "policy_type": "decree",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "trade",
+        "cost",
+        "compliance"
+      ],
+      "entities": [
+        "Chính phủ",
+        "Nghị quyết số 86/NQ-CP"
+      ],
+      "keywords": [
+        "chính sách kinh tế",
+        "thúc đẩy sản xuất",
+        "logistics",
+        "xuất nhập khẩu",
+        "tăng trưởng kinh tế",
+        "quý 4/2025"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "strategy",
+      "importance_score": 0.8,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "chinh phu",
+        "nghi quyet 86/nq-cp"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0006_02_1",
+    "content": "Nghị quyết 86/NQ-CP yêu cầu các Bộ (Tài chính, Công Thương, Tư pháp, Ngân hàng Nhà nước Việt Nam) và địa phương đánh giá tác động của thiên tai, bão lũ. Mục tiêu là rà soát kịch bản tăng trưởng và đảm bảo mục tiêu tăng trưởng kinh tế quốc gia đạt 8% trở lên vào năm 2025 và 10% trở lên vào năm 2026.",
+    "summary": "Nghị quyết 86/NQ-CP: Yêu cầu đánh giá tác động thiên tai. Mục tiêu tăng trưởng: 8%+ (2025), 10%+ (2026). Đối tượng: Bộ Tài chính, Công Thương, Tư pháp, Ngân hàng Nhà nước, địa phương.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Triển khai Nghị quyết 86/NQ-CP: Mục tiêu tăng trưởng, ổn định kinh tế vĩ mô",
+      "section": "2.1",
+      "subsection": "Các chính sách hỗ trợ, thúc đẩy sản xuất, thương mại, xuất nhập khẩu hiệu quả trong quý 4/2025",
+      "country": "Vietnam",
+      "policy_type": "decree",
+      "transport_type": "none",
+      "impact_type": [
+        "trade",
+        "cost",
+        "compliance",
+        "environment"
+      ],
+      "entities": [
+        "Chính phủ",
+        "Bộ Tài chính",
+        "Bộ Công Thương",
+        "Bộ Tư pháp",
+        "Ngân hàng Nhà nước Việt Nam",
+        "Nghị quyết số 86/NQ-CP"
+      ],
+      "keywords": [
+        "mục tiêu tăng trưởng",
+        "kiểm soát lạm phát",
+        "ổn định kinh tế vĩ mô",
+        "chính sách tài khóa",
+        "chính sách tiền tệ",
+        "tín dụng",
+        "quản lý thị trường"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "strategy",
+      "importance_score": 0.9,
+      "time_range": "2025-2026",
+      "entities_normalized": [
+        "chinh phu",
+        "bo tai chinh",
+        "bo cong thuong",
+        "bo tu phap",
+        "ngan hang nha nuoc viet nam",
+        "nghi quyet 86/nq-cp"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0006_02_2",
+    "content": "Nghị quyết 86/NQ-CP chỉ đạo kiểm soát lạm phát, duy trì ổn định kinh tế vĩ mô và thúc đẩy tăng trưởng. Chính phủ yêu cầu phối hợp chặt chẽ, linh hoạt chính sách tài khóa mở rộng hợp lý với chính sách tiền tệ phù hợp và các chính sách vĩ mô khác để đảm bảo các cân đối lớn của nền kinh tế.",
+    "summary": "Nghị quyết 86/NQ-CP: Kiểm soát lạm phát, ổn định kinh tế vĩ mô, thúc đẩy tăng trưởng. Phối hợp chính sách: Tài khóa (mở rộng hợp lý), tiền tệ (phù hợp), chính sách vĩ mô khác.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Triển khai Nghị quyết 86/NQ-CP: Mục tiêu tăng trưởng, ổn định kinh tế vĩ mô",
+      "section": "2.1",
+      "subsection": "Các chính sách hỗ trợ, thúc đẩy sản xuất, thương mại, xuất nhập khẩu hiệu quả trong quý 4/2025",
+      "country": "Vietnam",
+      "policy_type": "decree",
+      "transport_type": "none",
+      "impact_type": [
+        "trade",
+        "cost",
+        "compliance"
+      ],
+      "entities": [
+        "Chính phủ",
+        "Nghị quyết số 86/NQ-CP"
+      ],
+      "keywords": [
+        "kiểm soát lạm phát",
+        "ổn định kinh tế vĩ mô",
+        "chính sách tài khóa",
+        "chính sách tiền tệ",
+        "tăng trưởng kinh tế"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "strategy",
+      "importance_score": 0.9,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "chinh phu",
+        "nghi quyet 86/nq-cp"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0006_02_3",
+    "content": "Theo Nghị quyết 86/NQ-CP, tín dụng cần được hướng vào các lĩnh vực sản xuất kinh doanh, các lĩnh vực ưu tiên và các động lực tăng trưởng. Đồng thời, cần quản lý hiệu quả các thị trường vàng, chứng khoán, trái phiếu và bất động sản.",
+    "summary": "Nghị quyết 86/NQ-CP: Định hướng tín dụng vào sản xuất, kinh doanh, lĩnh vực ưu tiên. Quản lý hiệu quả: Thị trường vàng, chứng khoán, trái phiếu, bất động sản.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Triển khai Nghị quyết 86/NQ-CP: Mục tiêu tăng trưởng, ổn định kinh tế vĩ mô",
+      "section": "2.1",
+      "subsection": "Các chính sách hỗ trợ, thúc đẩy sản xuất, thương mại, xuất nhập khẩu hiệu quả trong quý 4/2025",
+      "country": "Vietnam",
+      "policy_type": "decree",
+      "transport_type": "none",
+      "impact_type": [
+        "trade",
+        "cost",
+        "compliance"
+      ],
+      "entities": [
+        "Chính phủ",
+        "Nghị quyết số 86/NQ-CP"
+      ],
+      "keywords": [
+        "tín dụng",
+        "quản lý thị trường",
+        "sản xuất kinh doanh",
+        "thị trường vàng",
+        "thị trường chứng khoán"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "strategy",
+      "importance_score": 0.8,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "chinh phu",
+        "nghi quyet 86/nq-cp"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0006_03_1",
+    "content": "Thủ tướng Chính phủ Phạm Minh Chính ban hành Công điện số 221/CĐ-TTg vào ngày 19/11/2025. Công điện này yêu cầu các bộ ngành và địa phương ưu tiên ổn định kinh tế vĩ mô, kiểm soát lạm phát và đảm bảo các cân đối lớn của nền kinh tế. Mục tiêu là tạo môi trường đầu tư kinh doanh thuận lợi và thúc đẩy tăng trưởng nhanh, bền vững.",
+    "summary": "Công điện 221/CĐ-TTg (19/11/2025) của Thủ tướng Phạm Minh Chính: Ưu tiên ổn định kinh tế vĩ mô, kiểm soát lạm phát, đảm bảo cân đối kinh tế. Mục tiêu: Tạo môi trường đầu tư thuận lợi, thúc đẩy tăng trưởng bền vững.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Công điện 221/CĐ-TTg: Ổn định kinh tế vĩ mô và thúc đẩy xuất khẩu",
+      "section": "2.1",
+      "subsection": "Tập trung ưu tiên giữ vững ổn định kinh tế vĩ mô, thúc đẩy xuất khẩu",
+      "country": "Vietnam",
+      "policy_type": "decree",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "trade",
+        "cost",
+        "compliance"
+      ],
+      "entities": [
+        "Thủ tướng Chính phủ Phạm Minh Chính",
+        "Công điện số 221/CĐ-TTg"
+      ],
+      "keywords": [
+        "ổn định kinh tế vĩ mô",
+        "thúc đẩy xuất khẩu",
+        "kiểm soát lạm phát",
+        "chính sách tài khóa",
+        "môi trường đầu tư kinh doanh",
+        "tăng trưởng bền vững"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "strategy",
+      "importance_score": 0.85,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "thu tuong chinh phu pham minh chinh",
+        "cong dien 221/cd-ttg"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0006_03_2",
+    "content": "Công điện 221/CĐ-TTg cũng chỉ đạo tiếp tục thực hiện chính sách tài khóa mở rộng hợp lý, có trọng tâm, trọng điểm và hiệu quả. Đặc biệt, cần tập trung quyết liệt các giải pháp thúc đẩy mạnh mẽ xuất khẩu, nhất là vào dịp cuối năm và đầu năm mới, để đáp ứng nhu cầu tiêu dùng tăng trên thị trường quốc tế trong dịp lễ Noel và Tết Dương lịch.",
+    "summary": "Công điện 221/CĐ-TTg: Thực hiện chính sách tài khóa mở rộng hiệu quả. Trọng tâm: Thúc đẩy mạnh mẽ xuất khẩu, đặc biệt cuối năm và đầu năm mới, đáp ứng nhu cầu thị trường quốc tế (Noel, Tết Dương lịch).",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Công điện 221/CĐ-TTg: Ổn định kinh tế vĩ mô và thúc đẩy xuất khẩu",
+      "section": "2.1",
+      "subsection": "Tập trung ưu tiên giữ vững ổn định kinh tế vĩ mô, thúc đẩy xuất khẩu",
+      "country": "Vietnam",
+      "policy_type": "decree",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "trade",
+        "cost"
+      ],
+      "entities": [
+        "Thủ tướng Chính phủ Phạm Minh Chính",
+        "Công điện số 221/CĐ-TTg"
+      ],
+      "keywords": [
+        "thúc đẩy xuất khẩu",
+        "chính sách tài khóa",
+        "thị trường quốc tế",
+        "tiêu dùng"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "strategy",
+      "importance_score": 0.8,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "thu tuong chinh phu pham minh chinh",
+        "cong dien 221/cd-ttg"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0006_04_1",
+    "content": "Trong quý 4/2025, các tỉnh miền Trung Việt Nam từ Hà Tĩnh đến Lâm Đồng đã chịu ảnh hưởng nặng nề bởi thiên tai, bão lũ lịch sử, bao gồm bão số 12 và bão số 13. Mưa lớn kỷ lục đã khiến mực nước một số sông ở Đắk Lắk và Khánh Hòa vượt mức lũ lịch sử.",
+    "summary": "Quý 4/2025: Miền Trung Việt Nam (Hà Tĩnh - Lâm Đồng) chịu ảnh hưởng bão lũ lịch sử (Bão 12, Bão 13). Mưa lớn kỷ lục, sông Đắk Lắk, Khánh Hòa vượt mức lũ lịch sử.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Tác động của thiên tai, bão lũ đến giao thông và logistics quý 4/2025",
+      "section": "2.1",
+      "subsection": "Các chính sách hỗ trợ khôi phục sản xuất, giao thương, logistics sau tác động của bão, lũ",
+      "country": "Vietnam",
+      "policy_type": "report",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "infrastructure",
+        "cost",
+        "trade",
+        "environment"
+      ],
+      "entities": [
+        "Bão số 12",
+        "Bão số 13",
+        "Hà Tĩnh",
+        "Lâm Đồng",
+        "Đắk Lắk",
+        "Khánh Hoà"
+      ],
+      "keywords": [
+        "thiên tai",
+        "bão lũ",
+        "miền Trung",
+        "mưa lũ lịch sử",
+        "quý 4/2025"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "fact",
+      "importance_score": 0.7,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "bao so 12",
+        "bao so 13",
+        "ha tinh",
+        "lam dong",
+        "dak lak",
+        "khanh hoa"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0006_04_2",
+    "content": "Thiên tai, bão và mưa lũ đã gây ngập lụt nghiêm trọng, thiệt hại nặng nề về người và cơ sở vật chất tại các tỉnh miền Trung. Các hoạt động giao thông, vận tải và logistics trên mọi loại hình (đường sắt, đường bộ, đường thủy, đường hàng không) đã bị gián đoạn nghiêm trọng.",
+    "summary": "Thiệt hại bão lũ: Ngập lụt, thiệt hại người/cơ sở vật chất. Gián đoạn nghiêm trọng: Giao thông, vận tải, logistics (đường sắt, bộ, thủy, hàng không).",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Tác động của thiên tai, bão lũ đến giao thông và logistics quý 4/2025",
+      "section": "2.1",
+      "subsection": "Các chính sách hỗ trợ khôi phục sản xuất, giao thương, logistics sau tác động của bão, lũ",
+      "country": "Vietnam",
+      "policy_type": "report",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "infrastructure",
+        "cost",
+        "trade"
+      ],
+      "entities": [
+        "Bão số 12",
+        "Bão số 13",
+        "Hà Tĩnh",
+        "Lâm Đồng",
+        "Đắk Lắk",
+        "Khánh Hoà"
+      ],
+      "keywords": [
+        "thiên tai",
+        "bão lũ",
+        "giao thông",
+        "vận tải",
+        "logistics",
+        "thiệt hại",
+        "gián đoạn"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "fact",
+      "importance_score": 0.7,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "bao so 12",
+        "bao so 13",
+        "ha tinh",
+        "lam dong",
+        "dak lak",
+        "khanh hoa"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0006_05_1",
+    "content": "Chính phủ Việt Nam ban hành Nghị quyết số 380/NQ-CP vào ngày 25/11/2025. Nghị quyết này tập trung vào các giải pháp khắc phục hậu quả thiên tai và phục hồi sản xuất tại các địa phương khu vực miền Trung sau đợt bão lũ lịch sử.",
+    "summary": "Nghị quyết 380/NQ-CP (25/11/2025) của Chính phủ: Khắc phục hậu quả thiên tai, phục hồi sản xuất miền Trung. Trọng tâm: An sinh xã hội, nhà ở, vệ sinh môi trường.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Nghị quyết 380/NQ-CP: Khắc phục hậu quả thiên tai, phục hồi sản xuất miền Trung",
+      "section": "2.1",
+      "subsection": "Các chính sách hỗ trợ khôi phục sản xuất, giao thương, logistics sau tác động của bão, lũ",
+      "country": "Vietnam",
+      "policy_type": "decree",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "infrastructure",
+        "cost",
+        "compliance",
+        "environment"
+      ],
+      "entities": [
+        "Chính phủ",
+        "Nghị quyết số 380/NQ-CP"
+      ],
+      "keywords": [
+        "khắc phục thiên tai",
+        "phục hồi sản xuất",
+        "an sinh xã hội",
+        "hạ tầng giao thông",
+        "miền Trung",
+        "ổn định thị trường"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "strategy",
+      "importance_score": 0.8,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "chinh phu",
+        "nghi quyet 380/nq-cp"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0006_05_2",
+    "content": "Nghị quyết 380/NQ-CP bao gồm các giải pháp an sinh xã hội, hỗ trợ nhà ở khẩn cấp, vệ sinh môi trường, phòng chống dịch bệnh và đảm bảo ổn định đời sống người dân. Ngoài ra, Nghị quyết cũng đề ra các giải pháp khôi phục hạ tầng thiết yếu như y tế, giáo dục, giao thông, cùng với việc khôi phục sản xuất, kinh doanh và ổn định thị trường.",
+    "summary": "Nghị quyết 380/NQ-CP: Khôi phục hạ tầng thiết yếu (y tế, giáo dục, giao thông). Mục tiêu: Khôi phục sản xuất, kinh doanh, ổn định thị trường. Bao gồm: An sinh xã hội, hỗ trợ nhà ở, vệ sinh môi trường, phòng chống dịch bệnh.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Nghị quyết 380/NQ-CP: Khắc phục hậu quả thiên tai, phục hồi sản xuất miền Trung",
+      "section": "2.1",
+      "subsection": "Các chính sách hỗ trợ khôi phục sản xuất, giao thương, logistics sau tác động của bão, lũ",
+      "country": "Vietnam",
+      "policy_type": "decree",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "infrastructure",
+        "cost",
+        "compliance",
+        "environment",
+        "social"
+      ],
+      "entities": [
+        "Chính phủ",
+        "Nghị quyết số 380/NQ-CP"
+      ],
+      "keywords": [
+        "khắc phục thiên tai",
+        "phục hồi sản xuất",
+        "an sinh xã hội",
+        "hạ tầng giao thông",
+        "y tế",
+        "giáo dục",
+        "ổn định thị trường"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "strategy",
+      "importance_score": 0.8,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "chinh phu",
+        "nghi quyet 380/nq-cp"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0006_06_1",
+    "content": "Thủ tướng Chính phủ Phạm Minh Chính ban hành Công điện số 220/CĐ-TTg vào ngày 18/11/2025. Công điện này yêu cầu các bộ ngành và địa phương tập trung hoàn thành việc cắt giảm và đơn giản hóa thủ tục hành chính, cùng với các điều kiện kinh doanh trong năm 2025, nhằm cải thiện môi trường kinh doanh.",
+    "summary": "Công điện 220/CĐ-TTg (18/11/2025) của Thủ tướng Phạm Minh Chính: Yêu cầu cắt giảm, đơn giản hóa thủ tục hành chính, điều kiện kinh doanh (2025). Mục tiêu: Cải thiện môi trường kinh doanh.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Công điện 220/CĐ-TTg: Cắt giảm thủ tục hành chính, cải thiện kinh doanh",
+      "section": "2.2",
+      "subsection": "Tiếp tục cắt giảm thủ tục hành chính để cải thiện môi trường kinh doanh",
+      "country": "Vietnam",
+      "policy_type": "decree",
+      "transport_type": "none",
+      "impact_type": [
+        "compliance",
+        "cost",
+        "digital"
+      ],
+      "entities": [
+        "Thủ tướng Chính phủ Phạm Minh Chính",
+        "Công điện số 220/CĐ-TTg"
+      ],
+      "keywords": [
+        "cắt giảm thủ tục hành chính",
+        "cải thiện môi trường kinh doanh",
+        "đơn giản hóa điều kiện kinh doanh",
+        "số hóa thủ tục hành chính",
+        "văn bản quy phạm pháp luật"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "regulation",
+      "importance_score": 0.9,
+      "time_range": "2025",
+      "entities_normalized": [
+        "thu tuong chinh phu pham minh chinh",
+        "cong dien 220/cd-ttg"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0006_06_2",
+    "content": "Công điện 220/CĐ-TTg chỉ đạo hoàn thành sửa đổi 485 văn bản quy phạm pháp luật để thực thi việc cắt giảm 2.164 thủ tục hành chính và 2.047 điều kiện kinh doanh đã được phê duyệt. Trong đó, 319 văn bản thuộc 14 bộ/cơ quan ngang bộ cần được sửa đổi ngay trong năm 2025.",
+    "summary": "Công điện 220/CĐ-TTg: Sửa đổi 485 văn bản pháp luật. Cắt giảm: 2.164 thủ tục hành chính, 2.047 điều kiện kinh doanh. Ưu tiên: 319 văn bản (14 bộ) hoàn thành 2025.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Công điện 220/CĐ-TTg: Cắt giảm thủ tục hành chính, cải thiện kinh doanh",
+      "section": "2.2",
+      "subsection": "Tiếp tục cắt giảm thủ tục hành chính để cải thiện môi trường kinh doanh",
+      "country": "Vietnam",
+      "policy_type": "decree",
+      "transport_type": "none",
+      "impact_type": [
+        "compliance",
+        "cost"
+      ],
+      "entities": [
+        "Thủ tướng Chính phủ Phạm Minh Chính",
+        "Công điện số 220/CĐ-TTg"
+      ],
+      "keywords": [
+        "cắt giảm thủ tục hành chính",
+        "điều kiện kinh doanh",
+        "văn bản quy phạm pháp luật",
+        "cải cách hành chính"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "regulation",
+      "importance_score": 0.85,
+      "time_range": "2025",
+      "entities_normalized": [
+        "thu tuong chinh phu pham minh chinh",
+        "cong dien 220/cd-ttg"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0006_06_3",
+    "content": "Theo Công điện 220/CĐ-TTg, 100% thủ tục hành chính liên quan đến doanh nghiệp phải được thực hiện trực tuyến, thông suốt, liền mạch và hiệu quả trong năm 2025. Mục tiêu là giảm tối đa việc sử dụng giấy tờ.",
+    "summary": "Công điện 220/CĐ-TTg: 100% thủ tục hành chính doanh nghiệp trực tuyến (2025). Mục tiêu: Thông suốt, hiệu quả, giảm giấy tờ tối đa.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Công điện 220/CĐ-TTg: Cắt giảm thủ tục hành chính, cải thiện kinh doanh",
+      "section": "2.2",
+      "subsection": "Tiếp tục cắt giảm thủ tục hành chính để cải thiện môi trường kinh doanh",
+      "country": "Vietnam",
+      "policy_type": "decree",
+      "transport_type": "none",
+      "impact_type": [
+        "digital",
+        "compliance",
+        "cost"
+      ],
+      "entities": [
+        "Thủ tướng Chính phủ Phạm Minh Chính",
+        "Công điện số 220/CĐ-TTg"
+      ],
+      "keywords": [
+        "thủ tục hành chính trực tuyến",
+        "số hóa",
+        "doanh nghiệp",
+        "giảm giấy tờ"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "regulation",
+      "importance_score": 0.8,
+      "time_range": "2025",
+      "entities_normalized": [
+        "thu tuong chinh phu pham minh chinh",
+        "cong dien 220/cd-ttg"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0006_07_1",
+    "content": "Chính phủ Việt Nam ban hành Nghị quyết số 66.7/2025/NQ-CP vào ngày 15/11/2025. Nghị quyết này quy định việc thay thế hoặc cắt giảm các thành phần hồ sơ trong thủ tục hành chính bằng cách khai thác thông tin từ các cơ sở dữ liệu quốc gia và chuyên ngành.",
+    "summary": "Nghị quyết 66.7/2025/NQ-CP (15/11/2025) của Chính phủ: Thay thế/cắt giảm giấy tờ hồ sơ hành chính. Phương pháp: Khai thác thông tin từ cơ sở dữ liệu quốc gia/chuyên ngành.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Nghị quyết 66.7/2025/NQ-CP: Cắt giảm giấy tờ hành chính bằng dữ liệu",
+      "section": "2.2",
+      "subsection": "Tiếp tục cắt giảm thủ tục hành chính để cải thiện môi trường kinh doanh",
+      "country": "Vietnam",
+      "policy_type": "decree",
+      "transport_type": "none",
+      "impact_type": [
+        "digital",
+        "compliance",
+        "cost"
+      ],
+      "entities": [
+        "Chính phủ",
+        "Nghị quyết số 66.7/2025/NQ-CP",
+        "Cơ sở dữ liệu quốc gia"
+      ],
+      "keywords": [
+        "cắt giảm giấy tờ",
+        "thủ tục hành chính",
+        "cơ sở dữ liệu quốc gia",
+        "số hóa",
+        "cải cách hành chính"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "regulation",
+      "importance_score": 0.8,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "chinh phu",
+        "nghi quyet 66.7/2025/nq-cp",
+        "co so du lieu quoc gia"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0006_07_2",
+    "content": "Nghị quyết 66.7/2025/NQ-CP áp dụng cho 786 thủ tục hành chính thuộc quản lý của 14 Bộ và 1 cơ quan ngang Bộ. Mục tiêu là thay thế các loại giấy tờ bằng thông tin điện tử tương ứng, góp phần số hóa và đơn giản hóa quy trình hành chính.",
+    "summary": "Nghị quyết 66.7/2025/NQ-CP: Áp dụng cho 786 thủ tục hành chính. Phạm vi: 14 Bộ và 1 cơ quan ngang Bộ. Mục tiêu: Số hóa, đơn giản hóa hành chính.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Nghị quyết 66.7/2025/NQ-CP: Cắt giảm giấy tờ hành chính bằng dữ liệu",
+      "section": "2.2",
+      "subsection": "Tiếp tục cắt giảm thủ tục hành chính để cải thiện môi trường kinh doanh",
+      "country": "Vietnam",
+      "policy_type": "decree",
+      "transport_type": "none",
+      "impact_type": [
+        "digital",
+        "compliance",
+        "cost"
+      ],
+      "entities": [
+        "Chính phủ",
+        "Nghị quyết số 66.7/2025/NQ-CP",
+        "Cơ sở dữ liệu quốc gia"
+      ],
+      "keywords": [
+        "thủ tục hành chính",
+        "số hóa",
+        "cắt giảm giấy tờ",
+        "cải cách hành chính"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "regulation",
+      "importance_score": 0.75,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "chinh phu",
+        "nghi quyet 66.7/2025/nq-cp",
+        "co so du lieu quoc gia"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0008_00_1",
+    "content": "Theo Điều 20, khoản 1, điểm a của Nghị định số 112/2014/NĐ-CP, quy trình mở hoặc nâng cấp cửa khẩu quốc tế và cửa khẩu chính bắt đầu bằng việc Chủ tịch Ủy ban nhân dân cấp tỉnh thành lập đoàn công tác. Đoàn này được thành lập theo đề nghị của Chỉ huy trưởng Bộ chỉ huy quân sự cấp tỉnh hoặc Ban Chỉ huy Bộ đội Biên phòng.",
+    "summary": "Nghị định 112/2014/NĐ-CP (Điều 20, khoản 1a): Quy trình mở/nâng cấp cửa khẩu quốc tế/chính. Bước 1: Thành lập đoàn công tác cấp tỉnh (do Chủ tịch UBND tỉnh quyết định, theo đề nghị của Bộ chỉ huy quân sự/Bộ đội Biên phòng).",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Procedures for Opening/Upgrading International Border Gates: Survey Phase",
+      "section": "Điều 20 Nghị định số 112/2014/NĐ-CP",
+      "subsection": "Trình tự, thủ tục mở, nâng cấp cửa khẩu quốc tế, cửa khẩu chính (khảo sát)",
+      "country": "Vietnam",
+      "policy_type": "decree",
+      "transport_type": "land",
+      "impact_type": [
+        "compliance",
+        "infrastructure"
+      ],
+      "entities": [
+        "Nghị định số 112/2014/NĐ-CP",
+        "Chỉ huy trưởng Bộ chỉ huy quân sự cấp tỉnh",
+        "Ban Chỉ huy Bộ đội Biên phòng",
+        "Chủ tịch Ủy ban nhân dân cấp tỉnh"
+      ],
+      "keywords": [
+        "cửa khẩu quốc tế",
+        "cửa khẩu chính",
+        "thủ tục mở cửa khẩu",
+        "nâng cấp cửa khẩu",
+        "quản lý biên giới"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "regulation",
+      "importance_score": 0.7,
+      "time_range": "2014-present",
+      "entities_normalized": [
+        "nghi dinh 112/2014/nd-cp",
+        "chi huy truong bo chi huy quan su cap tinh",
+        "ban chi huy bo doi bien phong",
+        "chu tich uy ban nhan dan cap tinh"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0008_00_2",
+    "content": "Đoàn công tác, do Ban Chỉ huy Bộ đội Biên phòng chủ trì, bao gồm đại diện các sở, ngành liên quan (Quân sự, Công an, Ngoại vụ, Công Thương, Y tế, Nông nghiệp, Môi trường, Xây dựng, Tài chính, UBND cấp xã, Chi cục Hải quan). Nhiệm vụ của đoàn là khảo sát, xác định địa điểm, đánh giá cơ sở vật chất, trang thiết bị, lực lượng kiểm tra, kiểm soát, và lưu lượng người, phương tiện, hàng hóa xuất nhập khẩu tại cửa khẩu dự kiến.",
+    "summary": "Đoàn công tác (do Bộ đội Biên phòng chủ trì, gồm nhiều sở/ngành): Khảo sát địa điểm, đánh giá cơ sở vật chất, trang thiết bị, lực lượng kiểm soát, lưu lượng xuất nhập khẩu tại cửa khẩu dự kiến.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Procedures for Opening/Upgrading International Border Gates: Survey Phase",
+      "section": "Điều 20 Nghị định số 112/2014/NĐ-CP",
+      "subsection": "Trình tự, thủ tục mở, nâng cấp cửa khẩu quốc tế, cửa khẩu chính (khảo sát)",
+      "country": "Vietnam",
+      "policy_type": "decree",
+      "transport_type": "land",
+      "impact_type": [
+        "compliance",
+        "infrastructure"
+      ],
+      "entities": [
+        "Nghị định số 112/2014/NĐ-CP",
+        "Ban Chỉ huy Bộ đội Biên phòng",
+        "Chi cục Hải quan"
+      ],
+      "keywords": [
+        "khảo sát biên giới",
+        "cửa khẩu quốc tế",
+        "cơ sở vật chất",
+        "kiểm tra kiểm soát",
+        "lưu lượng hàng hóa"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "regulation",
+      "importance_score": 0.7,
+      "time_range": "2014-present",
+      "entities_normalized": [
+        "nghi dinh 112/2014/nd-cp",
+        "ban chi huy bo doi bien phong",
+        "chi cuc hai quan"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0008_01_1",
+    "content": "Theo Nghị định số 112/2014/NĐ-CP, trong vòng 10 ngày làm việc sau khi hoàn thành khảo sát, Ban Chỉ huy Bộ đội Biên phòng phải tổng hợp kết quả. Kết quả này sau đó được gửi đến Chỉ huy trưởng Bộ Chỉ huy quân sự cấp tỉnh để báo cáo Chủ tịch Ủy ban nhân dân cấp tỉnh về việc mở hoặc nâng cấp cửa khẩu quốc tế và cửa khẩu chính.",
+    "summary": "Nghị định 112/2014/NĐ-CP: Sau khảo sát (10 ngày làm việc), Bộ đội Biên phòng báo cáo kết quả lên Chủ tịch UBND tỉnh (qua Bộ chỉ huy quân sự) về mở/nâng cấp cửa khẩu quốc tế/chính.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Procedures for Opening/Upgrading International Border Gates: Reporting and Bilateral Talks",
+      "section": "Điều 20 Nghị định số 112/2014/NĐ-CP",
+      "subsection": "Báo cáo và hội đàm mở, nâng cấp cửa khẩu quốc tế, cửa khẩu chính",
+      "country": "Vietnam",
+      "policy_type": "decree",
+      "transport_type": "land",
+      "impact_type": [
+        "compliance",
+        "trade",
+        "infrastructure"
+      ],
+      "entities": [
+        "Ban Chỉ huy Bộ đội Biên phòng",
+        "Chỉ huy trưởng Bộ Chỉ huy quân sự cấp tỉnh",
+        "Chủ tịch Ủy ban nhân dân cấp tỉnh",
+        "Nghị định số 112/2014/NĐ-CP"
+      ],
+      "keywords": [
+        "cửa khẩu quốc tế",
+        "cửa khẩu chính",
+        "thủ tục mở cửa khẩu",
+        "nâng cấp cửa khẩu",
+        "báo cáo kết quả"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "regulation",
+      "importance_score": 0.7,
+      "time_range": "2014-present",
+      "entities_normalized": [
+        "ban chi huy bo doi bien phong",
+        "chi huy truong bo chi huy quan su cap tinh",
+        "chu tich uy ban nhan dan cap tinh",
+        "nghi dinh 112/2014/nd-cp"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0008_01_2",
+    "content": "Trong vòng 15 ngày làm việc kể từ khi nhận được đề xuất, Ủy ban nhân dân cấp tỉnh có biên giới sẽ gửi văn bản cho chính quyền địa phương cấp tỉnh biên giới nước láng giềng. Mục đích là đề nghị hội đàm để thống nhất địa điểm, kế hoạch và thời gian dự kiến mở hoặc nâng cấp cửa khẩu quốc tế và cửa khẩu chính.",
+    "summary": "Nghị định 112/2014/NĐ-CP: Sau đề xuất (15 ngày làm việc), UBND tỉnh gửi văn bản cho tỉnh biên giới nước láng giềng. Mục tiêu: Hội đàm thống nhất địa điểm, kế hoạch, thời gian mở/nâng cấp cửa khẩu.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Procedures for Opening/Upgrading International Border Gates: Reporting and Bilateral Talks",
+      "section": "Điều 20 Nghị định số 112/2014/NĐ-CP",
+      "subsection": "Báo cáo và hội đàm mở, nâng cấp cửa khẩu quốc tế, cửa khẩu chính",
+      "country": "Vietnam",
+      "policy_type": "decree",
+      "transport_type": "land",
+      "impact_type": [
+        "compliance",
+        "trade",
+        "infrastructure"
+      ],
+      "entities": [
+        "Ủy ban nhân dân cấp tỉnh",
+        "Nghị định số 112/2014/NĐ-CP"
+      ],
+      "keywords": [
+        "cửa khẩu quốc tế",
+        "cửa khẩu chính",
+        "hội đàm biên giới",
+        "thủ tục mở cửa khẩu",
+        "nâng cấp cửa khẩu",
+        "hợp tác biên giới"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "regulation",
+      "importance_score": 0.7,
+      "time_range": "2014-present",
+      "entities_normalized": [
+        "uy ban nhan dan cap tinh",
+        "nghi dinh 112/2014/nd-cp"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0008_02_1",
+    "content": "Nghị định số 112/2014/NĐ-CP (điểm b, khoản 2) quy định về trình tự, thủ tục mở hoặc nâng cấp cửa khẩu phụ và lối mở biên giới. Trong vòng 15 ngày làm việc kể từ khi nhận được đề xuất từ Bộ Chỉ huy quân sự cấp tỉnh hoặc Ban Chỉ huy Bộ đội Biên phòng, Ủy ban nhân dân cấp tỉnh có biên giới sẽ gửi văn bản cho chính quyền địa phương cấp tỉnh biên giới nước láng giềng.",
+    "summary": "Nghị định 112/2014/NĐ-CP (Điều 20, khoản 2b): Quy trình mở/nâng cấp cửa khẩu phụ, lối mở biên giới. Sau đề xuất (15 ngày làm việc), UBND tỉnh gửi văn bản cho tỉnh biên giới nước láng giềng.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Procedures for Opening/Upgrading Auxiliary Border Gates and Crossings",
+      "section": "Khoản 2 Điều 20 Nghị định số 112/2014/NĐ-CP",
+      "subsection": "Trình tự, thủ tục mở, nâng cấp cửa khẩu phụ, lối mở biên giới",
+      "country": "Vietnam",
+      "policy_type": "decree",
+      "transport_type": "land",
+      "impact_type": [
+        "compliance",
+        "trade",
+        "infrastructure"
+      ],
+      "entities": [
+        "Nghị định số 112/2014/NĐ-CP",
+        "Bộ Chỉ huy quân sự cấp tỉnh",
+        "Ban Chỉ huy Bộ đội Biên phòng",
+        "Ủy ban nhân dân cấp tỉnh"
+      ],
+      "keywords": [
+        "cửa khẩu phụ",
+        "lối mở biên giới",
+        "thủ tục mở cửa khẩu",
+        "nâng cấp cửa khẩu",
+        "hội đàm biên giới"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "regulation",
+      "importance_score": 0.6,
+      "time_range": "2014-present",
+      "entities_normalized": [
+        "nghi dinh 112/2014/nd-cp",
+        "bo chi huy quan su cap tinh",
+        "ban chi huy bo doi bien phong",
+        "uy ban nhan dan cap tinh"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0008_02_2",
+    "content": "Văn bản này đề nghị tiến hành hội đàm để thống nhất địa điểm và thời gian dự kiến mở cửa khẩu phụ, hoặc mở/nâng cấp lối mở biên giới lên cửa khẩu phụ. Quy định này nhằm tạo điều kiện thuận lợi cho giao thương và quản lý biên giới.",
+    "summary": "Mục tiêu văn bản: Đề nghị hội đàm thống nhất địa điểm, thời gian dự kiến mở/nâng cấp cửa khẩu phụ hoặc lối mở biên giới. Nhằm thuận lợi hóa giao thương và quản lý.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Procedures for Opening/Upgrading Auxiliary Border Gates and Crossings",
+      "section": "Khoản 2 Điều 20 Nghị định số 112/2014/NĐ-CP",
+      "subsection": "Trình tự, thủ tục mở, nâng cấp cửa khẩu phụ, lối mở biên giới",
+      "country": "Vietnam",
+      "policy_type": "decree",
+      "transport_type": "land",
+      "impact_type": [
+        "compliance",
+        "trade",
+        "infrastructure"
+      ],
+      "entities": [
+        "Nghị định số 112/2014/NĐ-CP",
+        "Ủy ban nhân dân cấp tỉnh"
+      ],
+      "keywords": [
+        "cửa khẩu phụ",
+        "lối mở biên giới",
+        "hội đàm biên giới",
+        "giao thương",
+        "quản lý biên giới"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "regulation",
+      "importance_score": 0.6,
+      "time_range": "2014-present",
+      "entities_normalized": [
+        "nghi dinh 112/2014/nd-cp",
+        "uy ban nhan dan cap tinh"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0008_03",
+    "content": "Nghị định số 112/2014/NĐ-CP được bổ sung tại khoản 4 Điều 16, cho phép Chỉ huy trưởng Ban Chỉ huy Bộ đội Biên phòng quyết định mở cửa khẩu biên giới ngoài giờ làm việc trong các trường hợp khẩn cấp. Các trường hợp này bao gồm quốc phòng, an ninh, thiên tai, hỏa hoạn, cấp cứu người bị nạn, truy bắt tội phạm hoặc các lý do bất khả kháng khác. Quyết định này phải được thống nhất với cơ quan chức năng nước láng giềng. Sau khi quyết định, phải kịp thời báo cáo cho Chỉ huy trưởng Bộ Chỉ huy quân sự cấp tỉnh, Chủ tịch Ủy ban nhân dân cấp tỉnh, Bộ Tư lệnh Bộ đội Biên phòng và thông báo cho Công an cấp tỉnh. Người ra quyết định phải chịu trách nhiệm trước pháp luật.",
+    "summary": "- Amends Decree 112/2014/NĐ-CP, Article 16, Clause 4.\n- Allows Border Guard Command Chief to open border gates outside working hours for urgent cases.\n- Urgent cases include national defense, security, disasters, emergencies, crime pursuit, or other force majeure reasons.\n- Requires agreement with neighboring country authorities.\n- Mandates immediate reporting to provincial military command chief, provincial people's committee chairman, Border Guard High Command, and provincial police.\n- Decision-maker is legally responsible.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Emergency Border Gate Operations Outside Working Hours",
+      "section": "Khoản 4 Điều 16 Nghị định số 112/2014/NĐ-CP",
+      "subsection": "Quy định mở cửa khẩu biên giới ngoài giờ làm việc",
+      "country": "Vietnam",
+      "policy_type": "decree",
+      "transport_type": "land",
+      "impact_type": [
+        "compliance",
+        "security",
+        "infrastructure"
+      ],
+      "entities": [
+        "Nghị định số 112/2014/NĐ-CP",
+        "Chỉ huy trưởng Ban Chỉ huy Bộ đội Biên phòng",
+        "Chỉ huy trưởng Bộ Chỉ huy quân sự cấp tỉnh",
+        "Chủ tịch Ủy ban nhân dân cấp tỉnh",
+        "Bộ Tư lệnh Bộ đội Biên phòng",
+        "Công an cấp tỉnh"
+      ],
+      "keywords": [
+        "cửa khẩu biên giới",
+        "mở cửa ngoài giờ",
+        "tình huống khẩn cấp",
+        "quốc phòng an ninh",
+        "thiên tai",
+        "quản lý biên giới"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "regulation",
+      "importance_score": 0.8,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "decree 112/2014/nd-cp",
+        "border guard command chief",
+        "provincial military command chief",
+        "provincial people's committee chairman",
+        "border guard high command",
+        "provincial police"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0008_04",
+    "content": "Bộ Công Thương ban hành Thông tư số 55/2025/TT-BCT vào ngày 28/11/2025, sửa đổi, bổ sung một số điều của Thông tư số 07/2019/TT-BCT. Thông tư này quy định về xuất khẩu hàng dệt may sang Mexico theo Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương (CPTPP). Cụ thể, Thông tư số 55/2025/TT-BCT sửa đổi khoản 3 Điều 3, quy định Bộ Công Thương sẽ công bố lượng hạn ngạch thuế quan cho các năm tiếp theo. Việc công bố này dựa trên cam kết tại Thư song phương ngày 08/3/2018 giữa Bộ trưởng Bộ Công Thương Việt Nam và Bộ trưởng Kinh tế Mexico, áp dụng cho một số mặt hàng dệt may sử dụng nguồn cung thiếu hụt và quần áo trẻ em.",
+    "summary": "- Ministry of Industry and Trade (MoIT) issued Circular 55/2025/TT-BCT on 28/11/2025.\n- Amends Circular 07/2019/TT-BCT regarding textile and garment exports to Mexico under CPTPP.\n- Circular 55/2025/TT-BCT modifies Article 3, Clause 3.\n- MoIT to announce future tariff quotas based on 08/03/2018 bilateral letter with Mexico.\n- Applies to textiles with supply shortages and children's clothing.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Vietnam Amends CPTPP Textile Export Regulations to Mexico",
+      "section": "2.5",
+      "subsection": "Sửa đổi quy định xuất khẩu dệt may sang Mexico theo CPTPP",
+      "country": "Vietnam",
+      "policy_type": "circular",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "trade",
+        "compliance",
+        "cost"
+      ],
+      "entities": [
+        "Bộ Công Thương",
+        "Thông tư số 55/2025/TT-BCT",
+        "Thông tư số 07/2019/TT-BCT",
+        "Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương (CPTPP)",
+        "Thư song phương ngày 08/3/2018",
+        "Bộ trưởng Kinh tế Mexico"
+      ],
+      "keywords": [
+        "xuất khẩu dệt may",
+        "Mexico",
+        "CPTPP",
+        "hạn ngạch thuế quan",
+        "quy tắc xuất xứ",
+        "thương mại quốc tế"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "regulation",
+      "importance_score": 0.7,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "ministry of industry and trade",
+        "circular 55/2025/tt-bct",
+        "circular 07/2019/tt-bct",
+        "cptpp agreement",
+        "bilateral letter 08/03/2018",
+        "mexico's minister of economy"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0008_05_part1",
+    "content": "Thông tư số 55/2025/TT-BCT sửa đổi khoản 1 Điều 4, quy định hàng dệt may xuất khẩu sang Mexico phải có Giấy chứng nhận xuất xứ hàng hóa mẫu CPTPP. Giấy chứng nhận này phải được cơ quan có thẩm quyền cấp theo mẫu tại Phụ lục II của Thông tư số 06/2020/TT-BCT. Thông tư số 06/2020/TT-BCT này sửa đổi, bổ sung Thông tư số 03/2019/TT-BCT, quy định quy tắc xuất xứ hàng hóa trong Hiệp định CPTPP.",
+    "summary": "- Circular 55/2025/TT-BCT amends Article 4, Clause 1.\n- Requires CPTPP Certificate of Origin for textile exports to Mexico.\n- Certificate must follow the mẫu quy định tại Phụ lục II of Circular 06/2020/TT-BCT.\n- Circular 06/2020/TT-BCT amends Circular 03/2019/TT-BCT on CPTPP rules of origin.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "CPTPP Certificate of Origin and Rules for Non-Quota Textiles to Mexico",
+      "section": "Điều 4 Thông tư số 55/2025/TT-BCT",
+      "subsection": "Quy tắc xuất xứ và hạn ngạch thuế quan cho hàng dệt may xuất khẩu sang Mexico",
+      "country": "Vietnam",
+      "policy_type": "circular",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "compliance",
+        "trade",
+        "cost"
+      ],
+      "entities": [
+        "Thông tư số 55/2025/TT-BCT",
+        "Giấy chứng nhận xuất xứ hàng hóa mẫu CPTPP",
+        "Certificate of Origin form CPTPP",
+        "Phụ lục II",
+        "Thông tư số 06/2020/TT-BCT",
+        "Thông tư số 03/2019/TT-BCT",
+        "Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương (CPTPP)",
+        "Bộ Công Thương"
+      ],
+      "keywords": [
+        "quy tắc xuất xứ",
+        "CPTPP",
+        "hàng dệt may",
+        "Mexico",
+        "thuế suất nhập khẩu",
+        "chứng nhận xuất xứ",
+        "hạn ngạch thuế quan"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "regulation",
+      "importance_score": 0.7,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "circular 55/2025/tt-bct",
+        "cptpp certificate of origin",
+        "circular 06/2020/tt-bct",
+        "circular 03/2019/tt-bct",
+        "cptpp agreement",
+        "ministry of industry and trade"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0008_05_part2",
+    "content": "Thông tư số 55/2025/TT-BCT cũng sửa đổi điểm b khoản 3 Điều 4. Theo đó, hàng dệt may nằm ngoài hạn ngạch thuế quan tại số thứ tự 01, 02, 03 của Phụ lục I Thông tư này được hưởng thuế suất thuế nhập khẩu của Mexico theo CPTPP. Điều kiện là các mặt hàng này phải đáp ứng quy tắc xuất xứ hàng hóa quy định tại Hiệp định CPTPP và Thông tư số 03/2019/TT-BCT (được sửa đổi bởi Thông tư số 06/2020/TT-BCT).",
+    "summary": "- Circular 55/2025/TT-BCT amends Article 4, Clause 3, Point b.\n- Textiles outside tariff quotas (items 01, 02, 03 in Appendix I) qualify for Mexico's CPTPP import tariffs.\n- Condition: must meet CPTPP rules of origin as per CPTPP Agreement and Circular 03/2019/TT-BCT (amended by Circular 06/2020/TT-BCT).",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "CPTPP Certificate of Origin and Rules for Non-Quota Textiles to Mexico",
+      "section": "Điều 4 Thông tư số 55/2025/TT-BCT",
+      "subsection": "Quy tắc xuất xứ và hạn ngạch thuế quan cho hàng dệt may xuất khẩu sang Mexico",
+      "country": "Vietnam",
+      "policy_type": "circular",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "compliance",
+        "trade",
+        "cost"
+      ],
+      "entities": [
+        "Thông tư số 55/2025/TT-BCT",
+        "Giấy chứng nhận xuất xứ hàng hóa mẫu CPTPP",
+        "Certificate of Origin form CPTPP",
+        "Phụ lục II",
+        "Thông tư số 06/2020/TT-BCT",
+        "Thông tư số 03/2019/TT-BCT",
+        "Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương (CPTPP)",
+        "Bộ Công Thương"
+      ],
+      "keywords": [
+        "quy tắc xuất xứ",
+        "CPTPP",
+        "hàng dệt may",
+        "Mexico",
+        "thuế suất nhập khẩu",
+        "chứng nhận xuất xứ",
+        "hạn ngạch thuế quan"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "regulation",
+      "importance_score": 0.7,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "circular 55/2025/tt-bct",
+        "cptpp agreement",
+        "circular 03/2019/tt-bct",
+        "circular 06/2020/tt-bct",
+        "mexico",
+        "tariff quotas"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0008_06_part1",
+    "content": "Thông tư số 55/2025/TT-BCT sửa đổi điểm c khoản 3 Điều 4, quy định hàng dệt may thuộc hạn ngạch thuế quan tại số thứ tự 04 của Phụ lục I Thông tư này được hưởng thuế suất thuế nhập khẩu của Mexico theo CPTPP. Điều kiện là các mặt hàng này phải đáp ứng quy tắc xuất xứ hàng hóa quy định tại Hiệp định CPTPP và Thông tư số 03/2019/TT-BCT (được sửa đổi bởi Thông tư số 06/2020/TT-BCT).",
+    "summary": "- Circular 55/2025/TT-BCT amends Article 4, Clause 3, Point c.\n- Textiles within tariff quota item 04 (Appendix I) qualify for Mexico's CPTPP import tariffs.\n- Condition: must meet CPTPP rules of origin as per CPTPP Agreement and Circular 03/2019/TT-BCT (amended by Circular 06/2020/TT-BCT).",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "CPTPP Rules of Origin for Quota and Non-Quota Textiles (Item 04) to Mexico",
+      "section": "Điều 4 Thông tư số 55/2025/TT-BCT",
+      "subsection": "Quy tắc xuất xứ và hạn ngạch thuế quan cho hàng dệt may theo số thứ tự 04",
+      "country": "Vietnam",
+      "policy_type": "circular",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "compliance",
+        "trade",
+        "cost"
+      ],
+      "entities": [
+        "Thông tư số 55/2025/TT-BCT",
+        "Hiệp định CPTPP",
+        "Thông tư số 03/2019/TT-BCT",
+        "Thông tư số 06/2020/TT-BCT",
+        "Bộ Công Thương",
+        "Phụ lục I"
+      ],
+      "keywords": [
+        "hạn ngạch thuế quan",
+        "quy tắc xuất xứ",
+        "hàng dệt may",
+        "Mexico",
+        "CPTPP",
+        "thuế suất nhập khẩu"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "regulation",
+      "importance_score": 0.7,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "circular 55/2025/tt-bct",
+        "cptpp agreement",
+        "circular 03/2019/tt-bct",
+        "circular 06/2020/tt-bct",
+        "mexico",
+        "tariff quotas"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0008_06_part2",
+    "content": "Thông tư số 55/2025/TT-BCT cũng sửa đổi điểm d khoản 3 Điều 4. Theo đó, hàng dệt may nằm ngoài hạn ngạch thuế quan tại số thứ tự 04 của Phụ lục I Thông tư này được hưởng thuế suất thuế nhập khẩu của Mexico theo CPTPP. Điều kiện là các mặt hàng này phải đáp ứng quy tắc xuất xứ cụ thể mặt hàng quy định tại Điều 5 của Thông tư số 55/2025/TT-BCT.",
+    "summary": "- Circular 55/2025/TT-BCT amends Article 4, Clause 3, Point d.\n- Textiles outside tariff quota item 04 (Appendix I) qualify for Mexico's CPTPP import tariffs.\n- Condition: must meet specific rules of origin defined in Article 5 of Circular 55/2025/TT-BCT.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "CPTPP Rules of Origin for Quota and Non-Quota Textiles (Item 04) to Mexico",
+      "section": "Điều 4 Thông tư số 55/2025/TT-BCT",
+      "subsection": "Quy tắc xuất xứ và hạn ngạch thuế quan cho hàng dệt may theo số thứ tự 04",
+      "country": "Vietnam",
+      "policy_type": "circular",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "compliance",
+        "trade",
+        "cost"
+      ],
+      "entities": [
+        "Thông tư số 55/2025/TT-BCT",
+        "Hiệp định CPTPP",
+        "Thông tư số 03/2019/TT-BCT",
+        "Thông tư số 06/2020/TT-BCT",
+        "Bộ Công Thương",
+        "Phụ lục I"
+      ],
+      "keywords": [
+        "hạn ngạch thuế quan",
+        "quy tắc xuất xứ",
+        "hàng dệt may",
+        "Mexico",
+        "CPTPP",
+        "thuế suất nhập khẩu"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "regulation",
+      "importance_score": 0.7,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "circular 55/2025/tt-bct",
+        "cptpp agreement",
+        "mexico",
+        "tariff quotas"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0007_00",
+    "content": "Một Nghị quyết ban hành ngày 15/11/2025 quy định việc thay thế hoặc cắt giảm thành phần hồ sơ trong các thủ tục hành chính. Việc này được thực hiện bằng cách khai thác hoặc sử dụng thông tin từ các cơ sở dữ liệu quốc gia và chuyên ngành. Chính sách này áp dụng cho 786 thủ tục hành chính thuộc 14 Bộ và 1 cơ quan ngang Bộ. Ngoài ra, Nghị quyết cũng cắt giảm các loại giấy tờ trong thành phần hồ sơ giải quyết 8 thủ tục hành chính khác.",
+    "summary": "- Resolution issued 15/11/2025.\n- Replaces or reduces administrative document requirements.\n- Utilizes information from national and specialized databases.\n- Applies to 786 administrative procedures across 14 Ministries and 1 Ministry-level agency.\n- Reduces paperwork for 8 additional administrative procedures.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Quy định thay thế, cắt giảm hồ sơ hành chính bằng dữ liệu",
+      "section": "Tổng quan chính sách",
+      "subsection": "Quy định chung về hồ sơ hành chính",
+      "country": "Vietnam",
+      "policy_type": "resolution",
+      "transport_type": "none",
+      "impact_type": [
+        "digital",
+        "compliance"
+      ],
+      "entities": [
+        "Nghị quyết ngày 15/11/2025",
+        "cơ sở dữ liệu quốc gia",
+        "cơ sở dữ liệu chuyên ngành"
+      ],
+      "keywords": [
+        "thủ tục hành chính",
+        "hồ sơ",
+        "cắt giảm giấy tờ",
+        "chuyển đổi số",
+        "cơ sở dữ liệu"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "strategy",
+      "importance_score": 0.8,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "resolution 15/11/2025",
+        "national databases",
+        "specialized databases",
+        "ministries",
+        "administrative procedures"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0007_01",
+    "content": "Thủ tướng Chính phủ Phạm Minh Chính đã ký Chỉ thị số 33/CT-TTg vào ngày 6/11/2025. Chỉ thị này nhằm đẩy mạnh thực hiện đúng tiến độ và hiệu quả các nhiệm vụ được giao tại Nghị quyết số 71/NQ-CP (ngày 1/4/2025). Nghị quyết số 71/NQ-CP sửa đổi, bổ sung Chương trình hành động của Chính phủ thực hiện Nghị quyết số 57-NQ/TW (ngày 22/12/2024) của Bộ Chính trị. Các nghị quyết này tập trung vào đột phá phát triển khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số quốc gia. Chỉ thị 33/CT-TTg nêu rõ các giải pháp tập trung tối đa nguồn lực để giải quyết dứt điểm các nhiệm vụ quá hạn và phấn đấu hoàn thành 100% khối lượng công việc năm 2025 với chất lượng và hiệu quả.",
+    "summary": "- Prime Minister Phạm Minh Chính signed Directive 33/CT-TTg on 06/11/2025.\n- Aims to accelerate tasks from Resolution 71/NQ-CP (01/04/2025).\n- Resolution 71/NQ-CP amends Government Action Program for Politburo's Resolution 57-NQ/TW (22/12/2024).\n- Focus: breakthrough development in science, technology, innovation, and national digital transformation.\n- Directive 33/CT-TTg emphasizes resource mobilization to complete overdue tasks and achieve 100% work completion for 2025.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Chỉ thị thúc đẩy khoa học, công nghệ, chuyển đổi số",
+      "section": "2.3",
+      "subsection": "Đẩy mạnh phát triển khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số",
+      "country": "Vietnam",
+      "policy_type": "circular",
+      "transport_type": "none",
+      "impact_type": [
+        "digital",
+        "compliance"
+      ],
+      "entities": [
+        "Thủ tướng Chính phủ Phạm Minh Chính",
+        "Chỉ thị số 33/CT-TTg",
+        "Nghị quyết số 71/NQ-CP",
+        "Chương trình hành động của Chính phủ",
+        "Nghị quyết số 57-NQ/TW",
+        "Bộ Chính trị",
+        "Ban Chỉ đạo Trung ương"
+      ],
+      "keywords": [
+        "khoa học công nghệ",
+        "đổi mới sáng tạo",
+        "chuyển đổi số",
+        "Chỉ thị",
+        "tiến độ công việc",
+        "nhiệm vụ"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "strategy",
+      "importance_score": 0.9,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "prime minister pham minh chinh",
+        "directive 33/ct-ttg",
+        "resolution 71/nq-cp",
+        "resolution 57-nq/tw",
+        "politburo",
+        "science and technology",
+        "innovation",
+        "digital transformation"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0007_02",
+    "content": "Chính phủ đã ban hành Nghị định số 299/2025/NĐ-CP để sửa đổi và bổ sung một số điều của các nghị định liên quan đến biên phòng và biên giới quốc gia. Nghị định này điều chỉnh 7 nghị định hiện hành. Các nghị định được sửa đổi bao gồm: Nghị định số 34/2014/NĐ-CP (quy chế khu vực biên giới đất liền), Nghị định số 112/2014/NĐ-CP (quản lý cửa khẩu biên giới đất liền), Nghị định số 71/2015/NĐ-CP (quản lý hoạt động người, phương tiện khu vực biên giới biển), Nghị định số 77/2017/NĐ-CP (quản lý an ninh, trật tự cửa khẩu cảng), Nghị định số 114/2017/NĐ-CP (Đồn biên phòng vùng sâu, vùng xa), Nghị định số 106/2021/NĐ-CP (chi tiết Luật Biên phòng Việt Nam), và Nghị định số 34/2023/NĐ-CP (sửa đổi Nghị định số 112/2014/NĐ-CP).",
+    "summary": "- Government issued Decree 299/2025/NĐ-CP.\n- Amends and supplements existing decrees on border defense and national borders.\n- Modifies 7 decrees: 34/2014/NĐ-CP (land border areas), 112/2014/NĐ-CP (land border gate management), 71/2015/NĐ-CP (sea border activities), 77/2017/NĐ-CP (port border security), 114/2017/NĐ-CP (remote border posts), 106/2021/NĐ-CP (Vietnam Border Guard Law details), and 34/2023/NĐ-CP (amends 112/2014/NĐ-CP).",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Nghị định 299/2025/NĐ-CP sửa đổi quy định biên giới",
+      "section": "2.4",
+      "subsection": "Chính phủ ban hành Nghị định số 299/2025/NĐ-CP về biên phòng, biên giới quốc gia",
+      "country": "Vietnam",
+      "policy_type": "decree",
+      "transport_type": "multimodal",
+      "impact_type": [
+        "compliance",
+        "security"
+      ],
+      "entities": [
+        "Chính phủ",
+        "Nghị định số 299/2025/NĐ-CP",
+        "Nghị định số 34/2014/NĐ-CP",
+        "Nghị định số 112/2014/NĐ-CP",
+        "Nghị định số 71/2015/NĐ-CP",
+        "Nghị định số 77/2017/NĐ-CP",
+        "Nghị định số 114/2017/NĐ-CP",
+        "Nghị định số 106/2021/NĐ-CP",
+        "Luật Biên phòng Việt Nam",
+        "Nghị định số 34/2023/NĐ-CP"
+      ],
+      "keywords": [
+        "biên phòng",
+        "biên giới quốc gia",
+        "cửa khẩu",
+        "biên giới đất liền",
+        "biên giới biển",
+        "an ninh trật tự",
+        "quản lý"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "regulation",
+      "importance_score": 0.9,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "government",
+        "decree 299/2025/nd-cp",
+        "decree 34/2014/nd-cp",
+        "decree 112/2014/nd-cp",
+        "decree 71/2015/nd-cp",
+        "decree 77/2017/nd-cp",
+        "decree 114/2017/nd-cp",
+        "decree 106/2021/nd-cp",
+        "vietnam border guard law",
+        "decree 34/2023/nd-cp"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0007_03_part1",
+    "content": "Nghị định mới sửa đổi khoản 1 Điều 6 Nghị định số 34/2014/NĐ-CP, quy định về giấy tờ cần thiết cho công dân Việt Nam khi đi vào khu vực biên giới đất liền. Công dân Việt Nam phải có một trong các loại giấy tờ sau: Thẻ căn cước công dân, Thẻ căn cước, Căn cước điện tử hoặc giấy tờ tùy thân khác theo quy định của pháp luật.",
+    "summary": "- New Decree amends Article 6, Clause 1 of Decree 34/2014/NĐ-CP.\n- Specifies required documents for Vietnamese citizens entering land border areas.\n- Acceptable documents: Citizen ID Card, ID Card, Electronic ID, or other legal personal identification.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Quy định nhập cảnh khu vực biên giới đất liền",
+      "section": "2.4",
+      "subsection": "Quy định nhập cảnh khu vực biên giới đất liền cho công dân và người nước ngoài",
+      "country": "Vietnam",
+      "policy_type": "decree",
+      "transport_type": "land",
+      "impact_type": [
+        "compliance",
+        "security"
+      ],
+      "entities": [
+        "Nghị định số 34/2014/NĐ-CP",
+        "Công an cấp tỉnh",
+        "Thẻ căn cước công dân",
+        "Thẻ căn cước",
+        "Căn cước điện tử"
+      ],
+      "keywords": [
+        "biên giới đất liền",
+        "công dân Việt Nam",
+        "người nước ngoài",
+        "giấy phép",
+        "hộ chiếu",
+        "giấy tờ tùy thân"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "regulation",
+      "importance_score": 0.7,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "decree 34/2014/nd-cp",
+        "vietnamese citizens",
+        "land border areas",
+        "citizen id card",
+        "electronic id"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0007_03_part2",
+    "content": "Nghị định mới sửa đổi khoản 2 Điều 6 Nghị định số 34/2014/NĐ-CP, quy định về người nước ngoài vào khu vực biên giới đất liền. Người nước ngoài thường trú, tạm trú ở Việt Nam (trừ khu du lịch, dịch vụ, khu kinh tế) phải có giấy phép của Công an cấp tỉnh nơi thường trú, tạm trú hoặc Công an cấp tỉnh biên giới đất liền nơi đến. Họ phải mang theo hộ chiếu hoặc giấy tờ có giá trị đi lại quốc tế, giấy tờ liên quan đến cư trú tại Việt Nam và xuất trình khi cơ quan có thẩm quyền yêu cầu.",
+    "summary": "- New Decree amends Article 6, Clause 2 of Decree 34/2014/NĐ-CP.\n- Specifies requirements for foreigners entering land border areas (excluding tourist/economic zones).\n- Foreign residents/temporary residents need a permit from provincial police (residence or destination).\n- Must carry passport/international travel documents and Vietnam residency documents, and present upon request.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Quy định nhập cảnh khu vực biên giới đất liền",
+      "section": "2.4",
+      "subsection": "Quy định nhập cảnh khu vực biên giới đất liền cho công dân và người nước ngoài",
+      "country": "Vietnam",
+      "policy_type": "decree",
+      "transport_type": "land",
+      "impact_type": [
+        "compliance",
+        "security"
+      ],
+      "entities": [
+        "Nghị định số 34/2014/NĐ-CP",
+        "Công an cấp tỉnh",
+        "Thẻ căn cước công dân",
+        "Thẻ căn cước",
+        "Căn cước điện tử"
+      ],
+      "keywords": [
+        "biên giới đất liền",
+        "công dân Việt Nam",
+        "người nước ngoài",
+        "giấy phép",
+        "hộ chiếu",
+        "giấy tờ tùy thân"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "regulation",
+      "importance_score": 0.7,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "decree 34/2014/nd-cp",
+        "foreigners",
+        "land border areas",
+        "provincial police",
+        "passport",
+        "international travel documents",
+        "residency documents"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0007_04_part1",
+    "content": "Khi cơ quan, tổ chức Việt Nam đưa người nước ngoài vào khu vực biên giới đất liền, họ phải có giấy giới thiệu của cơ quan, tổ chức chủ quản. Cán bộ đi cùng phải có giấy tờ tùy thân hợp lệ. Đồng thời, cơ quan, tổ chức phải thông báo cho Ban Chỉ huy Bộ đội Biên phòng và Công an cấp tỉnh nơi đến biết trước ít nhất 24 giờ.",
+    "summary": "- Vietnamese organizations bringing foreigners into land border areas require a letter of introduction from the managing agency.\n- Accompanying staff must have valid personal identification.\n- Organizations must notify the Border Guard Command and provincial police of the destination at least 24 hours in advance.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Quy định đưa người nước ngoài vào biên giới đất liền",
+      "section": "2.4",
+      "subsection": "Quy định đối với cơ quan, tổ chức đưa người nước ngoài vào biên giới",
+      "country": "Vietnam",
+      "policy_type": "decree",
+      "transport_type": "land",
+      "impact_type": [
+        "compliance",
+        "security"
+      ],
+      "entities": [
+        "Ban Chỉ huy Bộ đội Biên phòng",
+        "Công an cấp tỉnh"
+      ],
+      "keywords": [
+        "người nước ngoài",
+        "biên giới đất liền",
+        "giấy giới thiệu",
+        "thông báo",
+        "đoàn đại biểu",
+        "đoàn cấp cao"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "regulation",
+      "importance_score": 0.6,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "vietnamese organizations",
+        "foreigners",
+        "land border areas",
+        "border guard command",
+        "provincial police"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0007_04_part2",
+    "content": "Đối với trường hợp người nước ngoài đi trong các đoàn đại biểu hoặc đoàn cấp cao vào khu vực biên giới đất liền, cơ quan, tổ chức của Việt Nam (cơ quan mời hoặc làm việc với đoàn) phải thông báo bằng văn bản cho Ban Chỉ huy Bộ đội Biên phòng và Công an cấp tỉnh nơi đến. Đồng thời, phải cử cán bộ đi cùng để hướng dẫn đoàn.",
+    "summary": "- For foreign delegations or high-level groups entering land border areas.\n- Inviting/working Vietnamese agency must provide written notification to Border Guard Command and provincial police of the destination.\n- Must assign accompanying staff for guidance.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Quy định đưa người nước ngoài vào biên giới đất liền",
+      "section": "2.4",
+      "subsection": "Quy định đối với cơ quan, tổ chức đưa người nước ngoài vào biên giới",
+      "country": "Vietnam",
+      "policy_type": "decree",
+      "transport_type": "land",
+      "impact_type": [
+        "compliance",
+        "security"
+      ],
+      "entities": [
+        "Ban Chỉ huy Bộ đội Biên phòng",
+        "Công an cấp tỉnh"
+      ],
+      "keywords": [
+        "người nước ngoài",
+        "biên giới đất liền",
+        "giấy giới thiệu",
+        "thông báo",
+        "đoàn đại biểu",
+        "đoàn cấp cao"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "regulation",
+      "importance_score": 0.6,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "foreign delegations",
+        "high-level groups",
+        "land border areas",
+        "border guard command",
+        "provincial police"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0007_05_part1",
+    "content": "Nghị định mới sửa đổi khoản 2 Điều 8 Nghị định số 34/2014/NĐ-CP, giảm thời gian xử lý lấy ý kiến đối với các dự án xây dựng trong khu vực biên giới đất liền. Thời gian lấy ý kiến từ Bộ Quốc phòng, Bộ Công an, Bộ Ngoại giao được rút ngắn từ 30 ngày xuống còn 20 ngày. Cơ quan quản lý nhà nước về xây dựng tại địa phương phải lấy ý kiến các Bộ này trước khi trình cấp có thẩm quyền phê duyệt. Chủ đầu tư phải thông báo bằng văn bản về ngày triển khai dự án hoặc khởi công xây dựng cho Ban chỉ huy Bộ đội Biên phòng, Công an cấp tỉnh và chính quyền địa phương sở tại ít nhất 03 ngày làm việc trước khi thực hiện.",
+    "summary": "- New Decree amends Article 8, Clause 2 of Decree 34/2014/NĐ-CP.\n- Reduces opinion processing time for border area construction projects from 30 to 20 days.\n- Opinions required from Ministry of National Defense, Ministry of Public Security, Ministry of Foreign Affairs.\n- Local construction management agencies must obtain these opinions before approval.\n- Project investors must notify Border Guard Command, provincial police, and local authorities at least 3 working days before project deployment/commencement.",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Quy định xây dựng dự án biên giới và danh sách xã phường",
+      "section": "2.4",
+      "subsection": "Quy định xây dựng dự án và danh sách địa phương biên giới",
+      "country": "Vietnam",
+      "policy_type": "decree",
+      "transport_type": "land",
+      "impact_type": [
+        "compliance",
+        "infrastructure"
+      ],
+      "entities": [
+        "Nghị định số 34/2014/NĐ-CP",
+        "Bộ Quốc phòng",
+        "Bộ Công an",
+        "Bộ Ngoại giao",
+        "Ban chỉ huy Bộ đội Biên phòng"
+      ],
+      "keywords": [
+        "dự án xây dựng",
+        "khu vực biên giới đất liền",
+        "thời gian xử lý",
+        "thông báo",
+        "chủ đầu tư",
+        "Phụ lục mới",
+        "xã phường biên giới"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "regulation",
+      "importance_score": 0.8,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "decree 34/2014/nd-cp",
+        "ministry of national defense",
+        "ministry of public security",
+        "ministry of foreign affairs",
+        "border guard command",
+        "provincial police",
+        "local authorities",
+        "construction projects",
+        "land border areas"
+      ]
+    }
+  },
+  {
+    "id": "chunk_0007_05_part2",
+    "content": "Nghị định mới cũng ban hành một Phụ lục mới về danh sách xã, phường thuộc khu vực biên giới đất liền. Việc này nhằm phù hợp với bộ máy chính quyền 2 cấp, loại bỏ cấp huyện trong danh sách.",
+    "summary": "- New Decree introduces a new Appendix.\n- Lists communes/wards in land border areas.\n- Adjusted to align with the two-tier administrative structure (removing district level).",
+    "metadata": {
+      "doc_id": "REPORT-Q4-2025",
+      "title": "Quy định xây dựng dự án biên giới và danh sách xã phường",
+      "section": "2.4",
+      "subsection": "Quy định xây dựng dự án và danh sách địa phương biên giới",
+      "country": "Vietnam",
+      "policy_type": "decree",
+      "transport_type": "land",
+      "impact_type": [
+        "compliance",
+        "infrastructure"
+      ],
+      "entities": [
+        "Nghị định số 34/2014/NĐ-CP",
+        "Bộ Quốc phòng",
+        "Bộ Công an",
+        "Bộ Ngoại giao",
+        "Ban chỉ huy Bộ đội Biên phòng"
+      ],
+      "keywords": [
+        "dự án xây dựng",
+        "khu vực biên giới đất liền",
+        "thời gian xử lý",
+        "thông báo",
+        "chủ đầu tư",
+        "Phụ lục mới",
+        "xã phường biên giới"
+      ],
+      "source": "2025 11bc quy dinh chinh sach quy 42025.pdf",
+      "date": "2025-Q4",
+      "chunk_type": "fact",
+      "importance_score": 0.5,
+      "time_range": "2025-Q4",
+      "entities_normalized": [
+        "land border areas",
+        "communes",
+        "wards",
+        "administrative structure"
+      ]
+    }
+  }
+]
